@@ -1,8 +1,8 @@
 lo 13100
-mi 6402
+mi 6404
 cu 3661
 do 3413
-la 3133
+la 3135
 le 2410
 pu 2383
 nu 2171
@@ -14,7 +14,7 @@ ko'a 1360
 ma 1247
 ka 1241
 ko 1145
-ca 1010
+ca 1011
 tom 956
 xu 940
 ra 834
@@ -51,7 +51,7 @@ mi'a 297
 ta 289
 no 284
 pa 276
-viska 272
+viska 274
 e 271
 e'o 270
 zdani 269
@@ -771,6 +771,7 @@ tolcri 18
 spatrmenta 18
 jitro 18
 lenjo 18
+cev 18
 titybisli 18
 ce'o 17
 tcaci 17
@@ -833,7 +834,6 @@ brife 16
 kibro 16
 i'a 16
 e'i 16
-cev 16
 si'unai 16
 vu'o 16
 lektcati 16

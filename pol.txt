@@ -1,7 +1,7 @@
 się 17522
 nie 14936
 jest 14604
-w 13169
+w 13170
 Tom 11520
 na 11041
 Nie 9677
@@ -40,7 +40,7 @@ Co 1527
 dla 1518
 Toma 1441
 domu 1393
-Mam 1349
+Mam 1350
 tylko 1331
 być 1328
 Jak 1295
@@ -100,7 +100,7 @@ mówi 715
 nas 712
 nigdy 699
 tę 698
-lat 695
+lat 696
 ciebie 681
 Kto 675
 Chciałbym 669
@@ -351,10 +351,10 @@ Moje 227
 tych 226
 aż 226
 Wszystko 225
+grać 225
 zna 225
 Nic 224
 poszedł 224
-grać 224
 porozmawiać 224
 wiesz 223
 znaleźć 222
@@ -545,13 +545,13 @@ albo 152
 szczęśliwy 152
 podczas 152
 błąd 151
+Dzieci 151
 jedną 151
 ponad 151
 zwykle 151
 powiedziała 151
 lub 151
 idzie 150
-Dzieci 150
 wiedziałem 150
 myślisz 150
 zostało 149
@@ -576,11 +576,11 @@ twoją 146
 całkiem 146
 chwili 146
 noc 145
+lubią 145
 człowiekiem 145
 Dzisiaj 145
 duży 144
 Idź 144
-lubią 144
 wszystkim 144
 rację 143
 natychmiast 143
@@ -671,10 +671,10 @@ dlatego 125
 wrócił 125
 rękę 125
 będziemy 125
+piłkę 124
 jaki 124
 słowo 124
 zewnątrz 124
-piłkę 123
 Kupiłem 123
 Tu 123
 kota 123
@@ -1391,6 +1391,7 @@ spotkaniu 60
 złe 60
 Jim 60
 Zgubiłem 60
+nożną 60
 chłopiec 60
 silny 60
 przykład 60
@@ -1422,7 +1423,6 @@ koło 59
 portfel 59
 najlepiej 59
 sądzisz 59
-nożną 59
 klasy 59
 kupiła 59
 śpiewa 59
@@ -1575,6 +1575,7 @@ sukcesu 53
 Pod 53
 Szybko 53
 kłamie 53
+dwadzieścia 53
 zrobisz 53
 rzece 53
 usłyszał 53
@@ -1607,7 +1608,6 @@ długopis 52
 wszędzie 52
 samej 52
 poważnie 52
-dwadzieścia 52
 mówiłem 52
 zamknięte 52
 wygra 52
@@ -2164,6 +2164,7 @@ szachy 38
 piechotą 38
 osobiście 38
 młoda 38
+osiem 38
 zobaczyłem 38
 paszport 38
 Mów 38
@@ -2217,7 +2218,6 @@ robimy 37
 Telefon 37
 autobusu 37
 Wątpię 37
-osiem 37
 pieszo 37
 Zadzwonię 37
 możliwość 37
@@ -2574,7 +2574,6 @@ wiedziała 31
 podniósł 31
 młodości 31
 dumna 31
-Wszędzie 31
 położyć 31
 niedziela 31
 Kilka 31
@@ -2658,6 +2657,7 @@ dziewczynka 30
 odpowiada 30
 Długo 30
 hiszpańsku 30
+Wszędzie 30
 należą 30
 zrobione 30
 starych 30
@@ -4553,7 +4553,6 @@ mapie 16
 płacz 16
 widokiem 16
 dziewięć 16
-Nigdzie 16
 uczonym 16
 prosiłem 16
 kartą 16
@@ -4823,6 +4822,7 @@ okazja 15
 Żona 15
 czysta 15
 Mogą 15
+Nigdzie 15
 konta 15
 weźmie 15
 poszedłeś 15
@@ -7499,7 +7499,6 @@ butelce 9
 dług 9
 nawyki 9
 wystąpienia 9
-Gdziekolwiek 9
 umysłu 9
 urządzenia 9
 przesada 9
@@ -8286,6 +8285,7 @@ Mądrze 8
 czyny 8
 produktów 8
 publiczność 8
+Gdziekolwiek 8
 względami 8
 owce 8
 kawiarnia 8

@@ -1,8 +1,8 @@
-i 53
+i 54
 I 27
 Tom 22
 Im 13
-nín 10
+nín 11
 a 10
 na 9
 Se 9
@@ -19,6 +19,7 @@ eneth 5
 Aníron 5
 Te 5
 Eru 5
+Mas 5
 Gi 4
 hí 4
 lîn 4
@@ -28,7 +29,6 @@ Menel 4
 ammen 4
 No 4
 Me 4
-Mas 4
 Nín 4
 dîn 4
 o 4
@@ -108,6 +108,7 @@ neledh 2
 redhor 2
 péd 2
 lhain 2
+megil 2
 Suilannad 1
 Meneg 1
 suilaid 1
@@ -473,3 +474,4 @@ och 1
 prestar 1
 aen 1
 thôl 1
+Emir 1

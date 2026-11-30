@@ -1,18 +1,18 @@
-je 6174
-sa 3815
+je 6178
+sa 3816
 som 2978
-Tom 2691
+Tom 2692
 si 2491
 to 2222
 na 1942
 že 1616
-v 1585
-a 1475
+v 1586
+a 1479
 Je 894
 mi 874
-sú 850
+sú 851
 ako 727
-Čo 683
+Čo 684
 čo 680
 má 660
 To 655
@@ -109,11 +109,11 @@ so 146
 keď 145
 kto 145
 jazyk 142
-dnes 140
+dnes 141
 čas 137
 knihu 135
 Kedy 134
-meno 132
+meno 133
 francúzsky 131
 kde 131
 majú 130
@@ -128,15 +128,15 @@ domov 125
 zajtra 124
 pomôcť 123
 teba 123
+nás 122
 niekedy 122
 nám 122
-nás 121
 Viem 121
 On 120
+viac 120
 Ak 120
 Všetko 120
 Každý 119
-viac 119
 Sme 118
 Nikdy 118
 doma 117
@@ -171,9 +171,9 @@ bez 104
 teraz 104
 dvere 103
 Táto 101
+zo 101
 mal 101
 ktoré 101
-zo 100
 čaj 100
 Tento 98
 kávu 98
@@ -191,10 +191,10 @@ Povedz 90
 Nič 89
 Máme 89
 Viete 89
+moje 88
 urobil 88
 Hovoríš 88
 Ďakujem 88
-moje 87
 Boh 87
 či 87
 Teraz 87
@@ -227,20 +227,20 @@ pred 80
 ak 79
 všetky 79
 dve 79
+medzi 79
 tým 79
 knihy 79
 Nemôžem 79
 Aká 78
 dom 77
 pri 77
-medzi 77
 povie 77
 Nikto 76
 odpoveď 76
 Videl 75
 deti 75
+jeden 74
 ktorá 74
-jeden 73
 svoj 73
 chce 73
 túto 73
@@ -404,6 +404,7 @@ Slovensku 46
 píše 45
 človeka 45
 často 45
+Ľudia 45
 ňu 45
 Rada 45
 „Nie 45
@@ -416,7 +417,6 @@ Učím 44
 taká 44
 matka 44
 nami 44
-Ľudia 44
 mohol 44
 šiel 44
 čom 44
@@ -427,6 +427,7 @@ krásne 43
 mala 43
 Európe 43
 správne 43
+týždeň 43
 šťastie 43
 rady 43
 zmysel 43
@@ -436,7 +437,6 @@ až 42
 krásna 42
 Akú 42
 Chceš 42
-týždeň 42
 mne 42
 jablko 42
 zaneprázdnený 42
@@ -591,6 +591,7 @@ celkom 32
 troch 32
 môžeme 32
 Austrálii 32
+začína 32
 hmyz 32
 môžete 32
 vy 32
@@ -615,7 +616,6 @@ Vy 31
 španielsky 31
 pieseň 31
 veta 31
-začína 31
 Nech 31
 Bostonu 31
 farbu 31
@@ -668,6 +668,7 @@ pekné 28
 brata 28
 môjho 28
 preč 28
+dní 28
 prísť 28
 učí 28
 Uvidíme 28
@@ -701,7 +702,6 @@ nejaké 27
 vina 27
 pero 27
 Pes 27
-dní 27
 vec 27
 svojom 27
 predtým 27
@@ -931,6 +931,7 @@ cukru 21
 Chcela 21
 Zbožňujem 21
 pádov 21
+Ahoj 20
 Niekedy 20
 pekný 20
 Stratil 20
@@ -939,6 +940,7 @@ postele 20
 rodiny 20
 Deti 20
 počuť 20
+teda 20
 najlepší 20
 detí 20
 nemajú 20
@@ -967,13 +969,11 @@ portugalsky 20
 pomaly 20
 Zabudla 20
 Indie 20
-Ahoj 19
 ucho 19
 hodinky 19
 tej 19
 šanca 19
 obed 19
-teda 19
 Nemohol 19
 dňa 19
 novú 19
@@ -1053,6 +1053,7 @@ dnu 18
 piť 18
 Potom 18
 iný 18
+týždni 18
 známy 18
 ťažká 18
 zomrel 18
@@ -1109,7 +1110,6 @@ hlúpy 17
 pravdepodobne 17
 zemiaky 17
 našla 17
-týždni 17
 chýba 17
 málo 17
 Nebola 17
@@ -1682,6 +1682,7 @@ Konečne 11
 autobus 11
 päťsto 11
 „Áno“ 11
+ovocia 11
 veria 11
 Tomovo 11
 kvet 11
@@ -1818,7 +1819,6 @@ nepijem 10
 učiteľka 10
 pôjde 10
 Nemecku 10
-ovocia 10
 žlté 10
 Alkohol 10
 poschodí 10
@@ -2092,6 +2092,7 @@ ostrý 9
 Ktorá 9
 slovinsky 9
 učím 9
+Jedzte 9
 tisíc 9
 dvore 9
 zub 9
@@ -2207,6 +2208,7 @@ nahnevaný 8
 dostať 8
 domácu 8
 dopredu 8
+Turecka 8
 Napíšte 8
 Jupiter 8
 veda 8
@@ -2377,7 +2379,6 @@ lyžicu 8
 Hľadal 8
 Alžírska 8
 Bulharska 8
-Jedzte 8
 Zobudil 8
 peňaženku 8
 taška 8
@@ -2421,6 +2422,7 @@ tečie 8
 tvoria 8
 Kjóto 8
 diaľke 8
+U 8
 nazýva 8
 obe 8
 Pijeme 8
@@ -2461,6 +2463,7 @@ ideme 8
 buď 8
 vegetarián 8
 vegetariánka 8
+zeleniny 8
 zakázané 8
 humor 8
 švédsky 8
@@ -2535,7 +2538,6 @@ Paríža 7
 ďalšia 7
 krajín 7
 chodia 7
-Turecka 7
 Gratulujem 7
 sústavy 7
 Nebude 7
@@ -2816,7 +2818,6 @@ Nechcela 7
 myši 7
 cudzí 7
 sever 7
-U 7
 hovorila 7
 Prečítajte 7
 Prečítaj 7
@@ -2856,7 +2857,6 @@ predala 7
 mozog 7
 banán 7
 juh 7
-zeleniny 7
 polievka 7
 hranice 7
 toalety 7
@@ -3027,6 +3027,7 @@ považuje 6
 Peniaze 6
 plávam 6
 vedú 6
+Nedeľa 6
 dobrí 6
 Večera 6
 Zmena 6
@@ -3525,7 +3526,6 @@ skúsiť 5
 vzduchu 5
 chodiť 5
 ostrovy 5
-Nedeľa 5
 postavu 5
 odviezť 5
 Rozhodli 5
@@ -4821,6 +4821,7 @@ Potreboval 4
 hrozno 4
 Koža 4
 častí 4
+časťou 4
 výška 4
 „Ty 4
 zlomené 4
@@ -5222,6 +5223,7 @@ zobák 4
 prípadne 4
 fyzicky 4
 využíva 4
+siedmich 4
 Orol 4
 hranica 4
 púšť 4
@@ -5301,6 +5303,7 @@ Glezg 4
 neurobte 4
 Kliešte 4
 Honšu 4
+prieliv 4
 národná 4
 „Vieš 4
 nočná 4
@@ -6295,6 +6298,7 @@ nejakom 3
 ty“ 3
 mrkvovú 3
 písaní 3
+končí 3
 () 3
 Čeština 3
 nejdeš 3
@@ -6374,7 +6378,6 @@ bunka 3
 hladká 3
 bunky 3
 žily 3
-časťou 3
 čreva 3
 dedinu 3
 stranami 3
@@ -6842,7 +6845,6 @@ nervy 3
 monoteistické 3
 tuky 3
 Plody 3
-siedmich 3
 jamu 3
 Kanada 3
 suverénny 3
@@ -7032,7 +7034,6 @@ majstra 3
 fascinujúca 3
 histórie 3
 Slabika 3
-prieliv 3
 tesár 3
 Špenát 3
 surový 3
@@ -8749,7 +8750,6 @@ vysvetlením 2
 necukrím 2
 otáznikom 2
 Opýtam 2
-končí 2
 Upratala 2
 Nenechajte 2
 drevený 2

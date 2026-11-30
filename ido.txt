@@ -1,10 +1,10 @@
-esas 3809
+esas 3811
 Me 2861
-la 2646
+la 2647
 ne 1677
-Tom 1374
-La 1281
-me 1123
+Tom 1375
+La 1282
+me 1125
 tu 1077
 Ka 952
 es 762
@@ -12,21 +12,21 @@ en 744
 havas 727
 vu 576
 Il 576
-Ni 539
-ke 531
+Ni 540
+ke 533
 mea 507
-a 500
+a 501
 esis 482
 di 474
 e 438
 volas 425
-povas 387
+povas 388
 Tu 361
+por 345
 tre 345
-por 344
 to 333
-il 330
-El 325
+il 331
+El 326
 Mea 322
 vi 289
 kun 274
@@ -37,8 +37,8 @@ tua 240
 ni 239
 quo 236
 bona 233
+Li 227
 To 227
-Li 226
 sua 218
 Ne 209
 kam 205
@@ -49,10 +49,10 @@ el 198
 ol 188
 qua 184
 bela 184
+Qua 168
 Vu 167
 Pro 167
 bezonas 165
-Qua 165
 parolas 164
 amas 161
 libro 159
@@ -96,16 +96,16 @@ mustas 105
 sur 104
 vidis 103
 pekunio 103
-Maria 102
+Maria 103
 lernas 101
 ilu 99
 odias 99
 homi 99
 patro 97
 ad 94
+dicis 94
 nia 93
 Quale 93
-dicis 93
 dil 93
 multe 92
 devas 92
@@ -123,8 +123,8 @@ esar 83
 aquo 83
 omno 83
 vivo 82
+facar 82
 al 81
-facar 81
 mondo 78
 Deo 78
 amiko 77
@@ -137,11 +137,11 @@ kredas 73
 nulo 72
 ibe 72
 darfas 71
+volis 71
 kompris 71
 dicas 71
 mikra 71
 konocas 71
-volis 70
 Ica 69
 vidas 69
 esos 69
@@ -182,9 +182,9 @@ kafeo 55
 co 54
 Sami 54
 manjis 53
+ulo 53
 Quala 53
 viro 52
-ulo 52
 on 52
 facas 52
 ilua 52
@@ -308,6 +308,7 @@ Ido 32
 fishi 32
 Ziri 32
 lingui 31
+suno 31
 kozo 31
 parolis 31
 nek 31
@@ -315,7 +316,6 @@ ofte 31
 divenis 31
 kaptis 31
 Tatoeba 30
-suno 30
 puero 30
 infanto 30
 sama 30
@@ -374,6 +374,7 @@ lago 25
 adheme 25
 Australia 25
 helpo 25
+tero 25
 jemeli 25
 onu 25
 karno 25
@@ -385,7 +386,6 @@ Por 24
 trovar 24
 nula 24
 irgo 24
-tero 24
 plusa 24
 mentias 24
 cielo 24
@@ -1228,6 +1228,7 @@ policistaro 7
 repteri 7
 homino 7
 kulo 7
+serioza 7
 musho 7
 Salas 7
 sucias 7
@@ -1287,6 +1288,7 @@ voyajas 6
 docas 6
 cesis 6
 fortunoza 6
+cirkum 6
 interesiva 6
 duktas 6
 Jane 6
@@ -1385,7 +1387,6 @@ L'amoro 6
 alkoholo 6
 mondumo 6
 kamiono 6
-serioza 6
 herbo 6
 Restez 6
 Yunini 6
@@ -1479,7 +1480,6 @@ tushez 5
 engajis 5
 servistino 5
 skribotablo 5
-cirkum 5
 Apertez 5
 remarkis 5
 vizitas 5
@@ -1573,7 +1573,6 @@ evis 5
 porko 5
 obliviez 5
 parlar 5
-Quan 5
 gratuita 5
 venerdio 5
 cienco 5
@@ -1984,6 +1983,7 @@ stifa 4
 fragi 4
 medalio 4
 dicus 4
+turnas 4
 mordis 4
 truo 4
 cesas 4
@@ -2077,6 +2077,7 @@ komfortigas 4
 prizentis 4
 liberala 4
 Jupitero 4
+espado 4
 jino 4
 giganto 4
 skriptis 4
@@ -2517,7 +2518,6 @@ muri 3
 rakonti 3
 kolo 3
 ponderas 3
-turnas 3
 vampiri 3
 alio 3
 juas 3
@@ -2748,7 +2748,6 @@ esforco 3
 pala 3
 tamburo 3
 reprezentas 3
-espado 3
 tenas 3
 vermuto 3
 tradukas 3
@@ -3233,6 +3232,7 @@ pavoro 2
 Respondez 2
 Marchez 2
 trotuaro 2
+Quan 2
 Ofte 2
 tipa 2
 redeso 2
@@ -9699,3 +9699,4 @@ ganso 1
 picho" 1
 jentile 1
 grandulo" 1
+kredabis 1

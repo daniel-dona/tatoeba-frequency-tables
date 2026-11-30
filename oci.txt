@@ -1,22 +1,22 @@
 de 4861
- 3843
+ 3844
 pas 3354
-es 3135
-a 2894
+es 3136
+a 2897
 la 2839
 un 2287
 lo 2124
-que 1750
-Tom 1528
+que 1751
+Tom 1530
 Lo 1480
 Es 1436
 una 1432
-La 1068
+La 1070
 e 968
 son 909
 en 781
+las 766
 per 765
-las 765
 Soi 696
 los 642
 se 603
@@ -56,13 +56,13 @@ cal 227
 sus 222
 De 217
 ma 217
-Maria 215
+Maria 216
 soi 211
 au 209
 fòrça 207
 o 204
+ton 204
 deu 204
-ton 203
 vos 200
 Un 193
 Èra 193
@@ -92,7 +92,7 @@ Ont 151
 sens 144
 sembla 144
 mès 143
-Aquesta 141
+Aquesta 142
 parlar 140
 Sèm 138
 d'un 136
@@ -187,14 +187,14 @@ còr 78
 Cresi 78
 E 77
 vòli 77
+Ziri 77
 Nadal 77
 problèma 76
 d'una 76
+Sembla 76
 siás 76
 sol 75
 francés 75
-Sembla 75
-Ziri 75
 vòstre 75
 prègui 74
 ora 74
@@ -207,6 +207,7 @@ líber 73
 sonque 73
 Fa 73
 ben 73
+li 72
 dos 72
 totes 72
 ai 72
@@ -214,7 +215,6 @@ matin 71
 Quina 71
 venir 71
 foguèt 71
-li 70
 ont 70
 dire 70
 men 69
@@ -273,6 +273,7 @@ aver 55
 degun 55
 d'aqueste 55
 mos 55
+An 55
 M'agradan 55
 aviá 55
 abans 54
@@ -281,7 +282,6 @@ entre 54
 polit 54
 òme 54
 maire 54
-An 54
 l'escòla 53
 manca 53
 Quan 53
@@ -390,6 +390,7 @@ entà 40
 crompat 40
 quitament 40
 Uèi 40
+Sami 40
 nòstra 40
 aital 40
 barba 40
@@ -398,7 +399,6 @@ dinèrs 39
 musica 39
 cara 39
 èran 39
-Sami 39
 manjat 39
 jornal 39
 film 38
@@ -585,6 +585,7 @@ l'amor 27
 granda 27
 ren 27
 Deman 27
+Sap 27
 vòstres 27
 manièra 27
 solelh 27
@@ -606,7 +607,6 @@ vista 26
 començat 26
 Mos 26
 Demòra 26
-Sap 26
 ela 26
 libres 26
 sòrre 26
@@ -795,6 +795,7 @@ Parlatz 20
 prèst 20
 dison 20
 cambiar 20
+deuriá 20
 L'ai 20
 daissat 20
 passèt 20
@@ -846,7 +847,6 @@ Veni 19
 causida 19
 catalan 19
 quatre 19
-deuriá 19
 Aquel 19
 Fau 19
 Legís 19
@@ -911,6 +911,7 @@ parli 17
 ès 17
 dromir 17
 l'agrada 17
+dur 17
 quauqu'un 17
 gats 17
 vergonha 17
@@ -967,7 +968,6 @@ nada 16
 prénguer 16
 Volerí 16
 quauquarren 16
-dur 16
 d'acòrd 16
 Podes 16
 ganhar 16
@@ -1374,6 +1374,7 @@ arribar 11
 rarament 11
 beròi 11
 esquèrra 11
+amassa 11
 ploja 11
 ger 11
 brava 11
@@ -1491,7 +1492,6 @@ longtemps 10
 brut 10
 hèn 10
 qu'ac 10
-amassa 10
 hèsta 10
 de't 10
 t'agrada 10
@@ -2467,6 +2467,7 @@ Cor 6
 l'as 6
 provòca 6
 volontat 6
+responsabilitat 6
 Ricardo 6
 magia 6
 aimada 6
@@ -2915,6 +2916,7 @@ l'enveja 5
 jògan 5
 Van 5
 frontièra 5
+despensa 5
 ròcas 5
 generacion 5
 mocion 5
@@ -3532,14 +3534,12 @@ l'escur 4
 le 4
 optimista 4
 haré 4
-responsabilitat 4
 corrècte 4
 30 4
 L'estiu 4
 poderós 4
 nascuts 4
 foncion 4
-despensa 4
 Anglatèrra 4
 L'enemic 4
 accions 4
@@ -5611,6 +5611,7 @@ L'intelligéncia 3
 defensa 3
 actuala 3
 loira 3
+cabussèt 3
 religiosa 3
 capricis 3
 absurda 3
@@ -6634,6 +6635,7 @@ semblarà 2
 Auriás 2
 deurà 2
 vendèt 2
+disc 2
 Èretz 2
 d'octòbre 2
 fisi 2
@@ -8640,7 +8642,6 @@ creisserà 2
 òcs 2
 s'amagan 2
 tuna 2
-cabussèt 2
 magdalenas 2
 poses 2
 pairal 2
@@ -8879,6 +8880,7 @@ facilita 2
 Raubaire 2
 menar 2
 pagarai 2
+saludat 2
 conquistar 2
 conquerir 2
 Assagi 2
@@ -8996,6 +8998,8 @@ impunidament 2
 rigor 2
 savoiards 2
 Seretz 2
+cabussava 2
+cabussat 2
 tornarèi 1
 Cridèc 1
 "ajuda" 1
@@ -9994,7 +9998,3 @@ Kiotò 1
 Ger 1
 trava 1
 n'estar 1
-créisher 1
-devarèc 1
-Suspausi 1
-Mahler 1

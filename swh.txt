@@ -1,5 +1,5 @@
 ya 1305
-na 1075
+na 1076
 wa 757
 kwa 700
 ni 631
@@ -26,9 +26,9 @@ hii 101
 zaidi 99
 hiyo 94
 kufanya 90
+wangu 90
 watu 89
 tu 89
-wangu 89
 kutoka 86
 hivyo 84
 kazi 83
@@ -71,9 +71,9 @@ ana 45
 ambayo 45
 hadi 45
 hili 45
+karibu 45
 kweli 44
 muda 44
-karibu 44
 mara 43
 nyumba 43
 vya 43
@@ -111,11 +111,11 @@ wewe 34
 mmoja 34
 si 33
 hata 33
+shule 33
 huo 33
 wengi 33
 baada 33
 mbili 32
-shule 32
 maisha 32
 habari 31
 hali 31
@@ -810,6 +810,7 @@ miji 6
 rasmi 6
 Mary 6
 zina 6
+wanaishi 6
 mjini 6
 Huyu 6
 mkewe 6
@@ -949,7 +950,6 @@ tufaha 5
 bahari 5
 meno 5
 magumu 5
-wanaishi 5
 York 5
 mwana 5
 Uko 5
@@ -1072,6 +1072,7 @@ huruma 5
 Alifanya 5
 maadui 5
 chumbani 5
+Wazazi 5
 kutisha 5
 usoni 5
 kibaya 5
@@ -1355,7 +1356,6 @@ kuboresha 4
 walinzi 4
 magurudumu 4
 akipiga 4
-Wazazi 4
 koti 4
 nasi 4
 kulipia 4

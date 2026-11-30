@@ -1,6 +1,6 @@
 es 312
-Eo 226
-yn 176
+Eo 227
+yn 178
 rhen 162
 di 125
 Tomos 110
@@ -8,7 +8,7 @@ ill 107
 lla 95
 Ys 86
 Ill 85
-Sa 82
+Sa 83
 llo 73
 Lla 64
 su 61
@@ -16,7 +16,7 @@ a 57
 yst 46
 mew 45
 eo 45
-Nw 41
+Nw 42
 sunt 38
 er 37
 Ty 35
@@ -24,7 +24,7 @@ Llo 35
 ci 32
 in 30
 mi 26
-Ke 23
+Ke 25
 tew 23
 i 23
 Gw 23
@@ -36,6 +36,7 @@ gath 20
 per 20
 gw 19
 sun 19
+llifr 18
 Dew 18
 gws 17
 af 17
@@ -43,7 +44,6 @@ e 17
 sew 17
 cu 17
 Nu 16
-llifr 16
 ffuin 16
 lw 16
 wol 16
@@ -67,6 +67,7 @@ padr 12
 sab 12
 ffeil 12
 ty 12
+gos 12
 negyn 12
 cath 11
 math 11
@@ -77,7 +78,6 @@ wid 11
 Yst 11
 Sew 11
 Pab 11
-gos 11
 h-es 11
 werdad 11
 gran 10
@@ -85,6 +85,7 @@ gran 10
 Saesonig 10
 Negyn 10
 nwstr 10
+ffager 10
 sempr 10
 fi 10
 ô 10
@@ -95,7 +96,6 @@ mai 9
 ffeirth 9
 morth 9
 munn 9
-ffager 9
 car 9
 cos 9
 es-ys 9
@@ -160,6 +160,7 @@ Si 6
 wenif 6
 ystafl 6
 peg 6
+alch 6
 manugad 5
 ffelig 5
 Es-sa 5
@@ -181,7 +182,6 @@ iog 5
 coffi 5
 Ki 5
 oran 5
-alch 5
 sig 5
 buf 5
 affrêner 5
@@ -200,6 +200,7 @@ fif 4
 menhif 4
 riant 4
 briwad 4
+wolef 4
 cach 4
 sul 4
 gan 4
@@ -373,6 +374,7 @@ inheirfent 3
 h-af 3
 yddew 3
 Der 3
+yspad 3
 'walurun 3
 fryd 2
 cathr 2
@@ -392,7 +394,6 @@ fanugant 2
 segruid 2
 linghedig 2
 Estuir 2
-wolef 2
 Lle 2
 fefeirafan 2
 canhaf 2
@@ -1345,7 +1346,6 @@ construith 1
 social 1
 "Trollar" 1
 pechad 1
-yspad 1
 h-iogaran 1
 ball-bedd 1
 S' 1
@@ -1432,3 +1432,6 @@ mudaf 1
 lub 1
 dwn 1
 ngwend 1
+phoden 1
+lleira-ty 1
+lleirath-gw 1

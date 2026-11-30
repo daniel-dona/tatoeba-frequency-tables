@@ -1,4 +1,4 @@
-on 29530
+on 29531
 ei 10823
 Tom 9934
 Hän 8501
@@ -18,7 +18,7 @@ ovat 2959
 sinä 2885
 sen 2773
 niin 2702
-Tämä 2437
+Tämä 2438
 Tomin 2353
 mitä 2337
 hänen 2168
@@ -1413,6 +1413,7 @@ Minäkin 61
 antanut 61
 väliltä 61
 syön 61
+vaarallinen 61
 Näytä 61
 koeta 61
 Ziri 61
@@ -1435,7 +1436,6 @@ kysy 60
 miehet 60
 vanhemmat 60
 muuten 60
-vaarallinen 60
 sängyssä 60
 koske 60
 Australiaan 60
@@ -1512,6 +1512,7 @@ sokeria 56
 istua 56
 erityisen 56
 Etsin 56
+Aika 56
 ovea 56
 yllättynyt 56
 suurempi 56
@@ -1556,7 +1557,6 @@ aion 55
 lauloi 55
 elokuviin 55
 poikansa 55
-Aika 55
 Vauva 55
 opiskelija 55
 jeniä 55
@@ -4188,6 +4188,7 @@ suostui 20
 järjestyksessä 20
 Jackson 20
 silmäsi 20
+iltaisin 20
 siirtää 20
 Söitkö 20
 typerys 20
@@ -4386,7 +4387,6 @@ suhde 19
 vapaalla 19
 osasi 19
 Niiden 19
-iltaisin 19
 Musta 19
 turvallisesti 19
 opimme 19
@@ -5957,6 +5957,7 @@ odotamme 13
 kiinnitti 13
 lämpötila 13
 harvinaista 13
+ilme 13
 toimivat 13
 kolmea 13
 ilmasto 13
@@ -6411,7 +6412,6 @@ Metsässä 12
 Kulta 12
 kirsikkapuun 12
 Hyppää 12
-ilme 12
 oudon 12
 vakavia 12
 tervetullut 12

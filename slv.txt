@@ -1,4 +1,4 @@
-je 1234
+je 1235
 se 286
 v 243
 Ali 241
@@ -34,10 +34,10 @@ Kako 54
 Govorim 53
 iz 52
 z 51
+kot 49
 ima 48
 Koliko 48
 moj 47
-kot 47
 ime 45
 bil 43
 moja 42
@@ -68,11 +68,11 @@ Ta 29
 bila 29
 bilo 29
 že 29
+bom 29
 On 28
 vedno 27
 ta 27
 Mary 27
-bom 27
 Moje 25
 Marija 25
 od 24
@@ -151,6 +151,7 @@ všeč 14
 živali 14
 nemško 14
 Glavno 14
+časa 13
 Če 13
 star 13
 jaz 13
@@ -158,7 +159,6 @@ Ti 13
 le 13
 težek 13
 dve 12
-časa 12
 Jutri 12
 imaš 12
 ljudi 12
@@ -234,6 +234,7 @@ psa 9
  9
 država 9
 mogoče 9
+Zdaj 9
 hvala 9
 srce 9
 Dober 8
@@ -302,7 +303,6 @@ besed 7
 piše 7
 štiri 7
 Imaš 7
-Zdaj 7
 novo 7
 stavkov 7
 Učim 7
@@ -1149,6 +1149,7 @@ unije 2
 poročil 2
 nadležno 2
 zoprno 2
+našega 2
 enajst 2
 dvanajst 2
 štirinajst 2
@@ -1824,6 +1825,7 @@ perilo 2
 kozarca 2
 krog 2
 Močno 2
+bolezen 2
 vzorec 2
 modra 2
 čudovite 2
@@ -2166,7 +2168,6 @@ Prizadeti 1
 prizadenejo 1
 zadovolji 1
 potrebe 1
-našega 1
 pohlepa 1
 Nikdar 1
 napiši 1
@@ -4279,7 +4280,6 @@ mehka 1
 vzhoda 1
 podajte 1
 sol 1
-bolezen 1
 širi 1
 gluh 1
 Ustavi 1
@@ -5486,3 +5486,9 @@ julija 1
 1887 1
 Dodaj 1
 izbirčen 1
+Rasizem 1
+najnevarnejša 1
+delal 1
+kuhar 1
+delala 1
+kuharica 1

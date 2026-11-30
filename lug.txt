@@ -1,10 +1,10 @@
-Tom 70
+Tom 71
 Njagala 23
 ku 20
 Ndi 20
 ki 19
-nnyo 17
-mu 15
+nnyo 18
+mu 16
 wa 12
 mmeka 10
 bulungi 9
@@ -19,6 +19,7 @@ eri 6
 Ekyo 6
 ddi 6
 Katonda 6
+Abaana 6
 ye 6
 Olya 6
 leero 6
@@ -44,10 +45,10 @@ Ogenda 4
 ssente 4
 Kino 4
 Ye 4
-Abaana 4
 Ennyumba 4
 musomesa 4
 ejjo 4
+omupiira 4
 Nja 4
 Osobola 4
 Ndowooza 4
@@ -57,6 +58,7 @@ Ngenda 4
 alina 4
 obudde 4
 Ono 4
+kuyiga 4
 ennimi 4
 ssomero 3
 Erinnya 3
@@ -64,6 +66,7 @@ Siri 3
 Okola 3
 mulimu 3
 omulimu 3
+gwange 3
 Jangu 3
 Genda 3
 okola 3
@@ -71,6 +74,7 @@ ennuma 3
 Simanyi 3
 okuyiga 3
 Maama 3
+kumpi 3
 Ng'enda 3
 Nze 3
 okulya 3
@@ -90,6 +94,7 @@ ewedde 3
 kya 3
 lulimi 3
 mukaaga 3
+Abayizi 3
 Leero 3
 nga 3
 Emirimu 3
@@ -101,8 +106,9 @@ kati 3
 ebibala 3
 kunywa 3
 Ki 3
-kuyiga 3
 Mary 3
+kibuga 3
+bange 3
 Empewo 3
 efuuwa 3
 asoma 3
@@ -113,14 +119,12 @@ lyo 2
 musawo 2
 Gyebale 2
 ddwaaliro 2
-gwange 2
 mpola 2
 Obeera 2
 Enjala 2
 Lwaki 2
 ejja 2
 emirembe 2
-kumpi 2
 akuwe 2
 omukisa 2
 Mukama 2
@@ -144,6 +148,8 @@ amaaso 2
 maddugavu 2
 kusoma 2
 ebitabo 2
+abeera 2
+n'essomero 2
 kyonna 2
 okusaba 2
 emiyembe 2
@@ -163,14 +169,13 @@ ekiteteyi 2
 empya 2
 yagenda 2
 ekiro 2
-omupiira 2
 ensi 2
 lwangu 2
 Weebaka 2
 mumpi 2
 Omukazi 2
 muwanvu 2
-Abayizi 2
+baagala 2
 Yalidde 2
 emmere 2
 wooli 2
@@ -191,6 +196,7 @@ balaza 2
 dduuka 2
 azannya 2
 bantu 2
+Mukwano 2
 Omusomesa 2
 omupya 2
 Nsenya 2
@@ -201,7 +207,6 @@ ya 2
 mmeeza 2
 Essaawa 2
 kikeerezi 2
-kibuga 2
 Lungereza 2
 kitabo 2
 alya 2
@@ -210,6 +215,7 @@ Njiga 2
 luzibu 2
 kikadde 2
 kimu 2
+na 2
 kwogera 2
 naawe 2
 ekirala 2
@@ -217,10 +223,10 @@ mmotoka 2
 balina 2
 Endagaano 2
 kuzina 2
-mupiira 2
 asobola 2
 ayogera 2
 anoonya 2
+tebaagala 2
 Teri 1
 atukiridde 1
 Tukyabanga 1
@@ -333,12 +339,10 @@ ekisinga 1
 muserikale 1
 okakasa 1
 talimba 1
-abeera 1
 mwesigwa 1
 ekizibu 1
 Tulabagane 1
 edda 1
-n'essomero 1
 Kyangu 1
 okutuukayo 1
 ekisere 1
@@ -404,7 +408,7 @@ nali 1
 wiki 1
 katale 1
 kaniisa 1
-Sabiiti 1
+Ssande 1
 Nabadde 1
 nekilooto 1
 jjo 1
@@ -436,7 +440,6 @@ Neebaka 1
 essaawa 1
 ebinkawoowo 1
 bampi 1
-baagala 1
 nkoko 1
 lwange 1
 olwamazaalibwa 1
@@ -630,7 +633,6 @@ babi 1
 bino 1
 bipya 1
 nnene 1
-Mukwano 1
 gwo 1
 kibiina 1
 ntono 1
@@ -657,7 +659,6 @@ kye 1
 nkubuza 1
 Nina 1
 baganda 1
-bange 1
 babiri 1
 okugenda 1
 ekitebe 1
@@ -713,7 +714,6 @@ Buli 1
 kiri 1
 Mpuliriza 1
 Tobeera 1
-na 1
 nsonyi 1
 olilukiiko 1
 Kandabe 1
@@ -761,6 +761,7 @@ okuzina 1
 talina 1
 bwagazi 1
 bwa 1
+mupiira 1
 okusirika 1
 ekibaddewo 1
 ekiseera 1
@@ -781,9 +782,18 @@ era 1
 ez’enjawulo 1
 ssatu 1
 ssaatu 1
-ez'enjwulo 1
+ez'enjawulo 1
 Oyogera 1
 mmeeka 1
 Nnyumirwa 1
 okukuyamba 1
 Bayiga 1
+kuzannya 1
+okuzannya 1
+Abazadde 1
+baafa 1
+ekikulu 1
+Bazadde 1
+babeera 1
+Omuyizi 1
+ayiga 1

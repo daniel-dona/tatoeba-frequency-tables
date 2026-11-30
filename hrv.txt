@@ -4,7 +4,7 @@ u 655
 sam 553
 da 514
 li 462
-Tom 378
+Tom 379
 na 374
 ne 334
 i 281
@@ -95,10 +95,10 @@ tamo 41
 vremena 40
 Volim 39
 znam 39
+puno 39
 knjiga 38
 Da 38
 Kada 38
-puno 38
 Moja 37
 Mogu 37
 Danas 37
@@ -502,6 +502,7 @@ Neka 9
 pod 9
 daleko 9
 Ljudi 9
+prijatelja 9
 vlak 9
 zauzet 9
 velika 9
@@ -553,7 +554,6 @@ igra 8
 veoma 8
 Hoću 8
 osim 8
-prijatelja 8
 živjeti 8
 brata 8
 Imao 8
@@ -595,6 +595,7 @@ Voliš 8
 govorio 8
 sata 8
 Sutra 8
+spava 8
 voziti 8
 Jeste 8
 Stvarno 8
@@ -682,7 +683,6 @@ voda 7
 televiziju 7
 Naš 7
 nedjeljom 7
-spava 7
 novine 7
 stalno 7
 njim 7
@@ -3099,6 +3099,7 @@ debeo 2
 prestaneš 2
 budan 2
 sjeo 2
+Nemaš 2
 Rimu 2
 Isus 2
 Čuli 2
@@ -7761,7 +7762,6 @@ bazira 1
 osobnom 1
 iskustvu 1
 nađemo 1
-Nemaš 1
 muda 1
 ljutnju 1
 doručkovati 1

@@ -1,13 +1,13 @@
-on 1681
-Ma 986
+on 1684
+Ma 987
 ei 779
 Tom 650
 Kas 469
-sa 455
+sa 458
 Ta 379
 et 357
 See 299
-ma 230
+ma 231
 seda 225
 oma 210
 see 201
@@ -26,16 +26,16 @@ Me 130
 oled 107
 mulle 107
 selle 96
+Nad 95
 mind 94
+mu 94
 midagi 93
-Nad 93
-mu 93
 ära 89
-minu 87
+minu 88
 palju 84
 Miks 82
 Kui 81
-Mu 79
+Mu 81
 Minu 78
 Tomi 77
 meeldib 76
@@ -57,12 +57,12 @@ sinu 62
 hea 60
 sul 58
 välja 57
+te 57
 mis 56
 saa 56
 Mulle 56
+ema 55
 teha 55
-te 55
-ema 54
 Palun 51
 tea 51
 minna 50
@@ -99,6 +99,7 @@ kes 37
 olla 37
 tahab 37
 inglise 37
+ka 36
 räägi 36
 kas 36
 tean 36
@@ -108,7 +109,6 @@ taha 35
 koju 35
 või 35
 seal 35
-ka 34
 aru 34
 sellest 34
 eile 34
@@ -121,13 +121,14 @@ mul 33
 pealinn 33
 mitte 32
 suur 32
+meie 31
 armastan 31
 aega 31
 koos 31
 räägin 31
 elab 31
-meie 30
 nagu 30
+nüüd 30
 enam 30
 siis 29
 eest 29
@@ -139,8 +140,8 @@ arvan 29
 minema 29
 Tere 28
 läheb 28
-nüüd 28
 kolm 28
+raamatu 28
 teed 27
 tegema 27
 Mina 27
@@ -148,7 +149,6 @@ sõber 27
 ainult 26
 tead 26
 peale 26
-raamatu 26
 tahad 26
 juba 25
 süüa 25
@@ -159,12 +159,14 @@ Meil 25
 meeldi 25
 õppida 25
 oleks 24
+läbi 24
 olid 24
 valmis 24
 läks 24
 kodus 24
 naine 24
 tegi 24
+raamatut 24
 olete 24
 saan 24
 Koer 24
@@ -175,7 +177,6 @@ Millal 23
 aastat 23
 Sul 23
 üles 23
-läbi 22
 alati 22
 tuleb 22
 teine 22
@@ -186,22 +187,22 @@ Täna 22
 tee 22
 mina 22
 natuke 22
+päev 21
 ilma 21
 teada 21
 Keegi 21
-raamatut 21
 elan 21
 üks 21
 vana 21
 sinuga 21
 kus 21
-päev 20
 kiiresti 20
 meeldivad 20
 minuga 20
 oleme 20
 pea 20
 tahtnud 20
+iga 20
 Tomiga 20
 Toomas 20
 Ei 19
@@ -209,7 +210,6 @@ taga 19
 Need 19
 saada 19
 väsinud 19
-iga 19
 räägib 19
 end 18
 tuli 18
@@ -234,6 +234,7 @@ raamat 17
 õde 17
 just 17
 jaoks 17
+kõige 17
 viis 17
 lähen 17
 enda 17
@@ -254,7 +255,6 @@ palun 16
 tüdruk 16
 saanud 16
 mees 16
-kõige 16
 väike 16
 õhtul 16
 temaga 16
@@ -279,6 +279,7 @@ teeb 15
 teinud 15
 vanem 15
 vett 15
+kooli 15
 töötab 15
 polnud 15
 näinud 15
@@ -301,7 +302,6 @@ teil 14
 kohvi 14
 korda 14
 õigus 14
-kooli 14
 ennast 14
 Mari 14
 neid 14
@@ -348,9 +348,11 @@ meile 12
 vihkan 12
 probleem 12
 haige 12
+Nüüd 12
 rääkinud 12
 õppima 12
 koolis 12
+sõbrad 12
 tihti 12
 enne 12
 räägitakse 12
@@ -359,6 +361,7 @@ Tule 12
 Bostonisse 12
 teile 12
 meil 12
+vanemad 12
 usu 12
 Räägi 12
 rääkima 12
@@ -373,7 +376,6 @@ head 11
 poleks 11
 Ärge 11
 elame 11
-Nüüd 11
 valge 11
 olin 11
 sööb 11
@@ -381,8 +383,8 @@ huvitav 11
 uuesti 11
 pidanud 11
 Anna 11
-vanemad 11
 Mine 11
+elavad 11
 Thomas 11
 täis 10
 neile 10
@@ -405,6 +407,7 @@ käib 10
 eelmisel 10
 loomad 10
 türgi 10
+lähedal 10
 tahaksin 10
 nägid 10
 teist 10
@@ -417,7 +420,6 @@ Milline 10
 Vabandust 10
 oleksin 10
 suurepärane 10
-sõbrad 10
 õnnelik 10
 liha 10
 veini 10
@@ -425,7 +427,6 @@ juua 10
 võin 10
 lugeda 10
 nime 10
-elavad 10
 hispaania 10
 poolt 9
 noor 9
@@ -444,7 +445,6 @@ John 9
 rikas 9
 parim 9
 tööle 9
-lähedal 9
 heaks 9
 piima 9
 hõivatud 9
@@ -821,6 +821,7 @@ anna 5
 veidi 5
 tark 5
 pere 5
+töötan 5
 hiljaks 5
 tulevad 5
 purjus 5
@@ -870,6 +871,7 @@ teadis 5
 võtan 5
 võid 5
 olime 5
+võtab 5
 mures 5
 temalt 5
 Räägime 5
@@ -903,6 +905,7 @@ ootad 5
 Keda 5
 endiselt 5
 Tõenäoliselt 5
+Millist 5
 tuul 4
 sain 4
 tõi 4
@@ -1089,7 +1092,6 @@ ringi 4
 tahaks 4
 arva 4
 omad 4
-võtab 4
 pikem 4
 võiksid 4
 jõi 4
@@ -1166,6 +1168,7 @@ eksis 3
 kella 3
 inimestele 3
 kellel 3
+haigus 3
 üksinda 3
 Kogu 3
 mütsi 3
@@ -1327,7 +1330,6 @@ silmapilgul 3
 suures 3
 paistis 3
 kasutage 3
-töötan 3
 Hobune 3
 klaasi 3
 Saksamaale 3
@@ -1405,6 +1407,7 @@ Tahtsin 3
 ühel 3
 saadik 3
 suutnud 3
+Millise 3
 kahte 3
 kahju 3
 unine 3
@@ -1587,7 +1590,9 @@ silmast 3
 tarkvara 3
 uusimale 3
 versioonile 3
+lugesid 3
 kohmakas 3
+kokana 3
 tänavatel 2
 antud 2
 südametunnistus 2
@@ -1611,7 +1616,6 @@ iganes 2
 kiita 2
 nõudis 2
 kirjutatakse 2
-haigus 2
 lükkas 2
 kestis 2
 tegelevad 2
@@ -1986,6 +1990,7 @@ eelistab 2
 talt 2
 abielluda 2
 lootust 2
+vanni 2
 terviseks 2
 käitud 2
 restoran 2
@@ -2197,6 +2202,7 @@ suudlesid 2
 kuulen 2
 kuskil 2
 vihkad 2
+loed 2
 poissi 2
 lubada 2
 hinde 2
@@ -2530,7 +2536,6 @@ pensionile 2
 Suvel 2
 kutsuti 2
 poisiga 2
-Millist 2
 Igaüks 2
 tulite 2
 aeglane 2
@@ -2600,6 +2605,7 @@ Greene 2
 lemmikkirjanikke 2
 seisavad 2
 politseinikud 2
+Töötan 2
 prantsusekeelset 2
 luuletust 2
 jooksevad 2
@@ -2638,6 +2644,7 @@ püüdsin 2
 Lily 2
 Lugesin 2
 reeglit 2
+lugesite 2
 Sellises 1
 kärestikus 1
 mõtlematu 1
@@ -3825,7 +3832,6 @@ mangot 1
 küsisin 1
 plaanivad 1
 optimistlik 1
-vanni 1
 seejärel 1
 rahune 1
 Sõpruse 1
@@ -4107,7 +4113,6 @@ tassikese 1
 kohviga 1
 armsa 1
 nuku 1
-Millise 1
 Pulber 1
 lahustuv 1
 kahtlemata 1
@@ -4562,7 +4567,6 @@ eksid 1
 õega 1
 Maavärinad 1
 läksite 1
-loed 1
 veri 1
 lipsud 1
 kibestunud 1
@@ -6635,7 +6639,6 @@ Hoone 1
 võrdset 1
 sulges 1
 naeratab 1
-Töötan 1
 kohaletoimetajana 1
 Seine 1
 Nuja 1
@@ -6788,7 +6791,6 @@ talumatud 1
 parimas 1
 pettumusi 1
 jõid 1
-lugesid 1
 needsin 1
 riku 1
 targem 1
@@ -7052,3 +7054,6 @@ Lugege 1
 Rongad 1
 Varesed 1
 muutus 1
+Rassism 1
+aja 1
+ohtlikum 1
