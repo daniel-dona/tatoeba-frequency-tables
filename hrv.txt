@@ -1,7 +1,7 @@
 je 1973
 se 712
 u 655
-sam 553
+sam 556
 da 514
 li 462
 Tom 379
@@ -13,7 +13,7 @@ su 246
 to 225
 Ne 223
 nije 196
-si 188
+si 189
 za 187
 što 187
 od 173
@@ -30,7 +30,7 @@ Ja 109
 Ona 108
 bi 102
 ću 95
-bio 89
+bio 91
 o 89
 ga 84
 ima 77
@@ -63,18 +63,18 @@ može 52
 iz 52
 dan 51
 prije 51
+Koliko 51
 nešto 51
 on 50
 tako 50
 vrijeme 50
-Koliko 50
 vrlo 50
 moj 49
 kao 49
+bila 49
 a 48
 jako 48
 svoj 48
-bila 48
 samo 48
 svoje 47
 bilo 47
@@ -83,15 +83,15 @@ sa 47
 koji 46
 ovo 45
 svoju 45
+ja 45
+tamo 44
 U 44
-ja 44
 živi 44
 nisam 43
 mu 43
 ili 42
 do 42
 Moj 41
-tamo 41
 vremena 40
 Volim 39
 znam 39
@@ -164,6 +164,7 @@ bili 26
 želi 26
 Nemam 26
 čovjek 25
+ste 25
 kući 25
 raditi 25
 grad 25
@@ -173,7 +174,6 @@ Moram 25
 tvoje 24
 dobar 24
 tko 24
-ste 24
 ako 24
 svojim 24
 jer 24
@@ -269,6 +269,7 @@ put 17
 nisu 17
 koliko 17
 pitanje 16
+I 16
 Bilo 16
 Kad 16
 gradu 16
@@ -286,7 +287,6 @@ Tomu 16
 znao 16
 tvoja 15
 njegov 15
-I 15
 Moraš 15
 Hoćeš 15
 imaju 15
@@ -313,6 +313,7 @@ neki 14
 kod 14
 Nikada 14
 pa 14
+dugo 14
 Bez 14
 vode 14
 Htio 14
@@ -337,7 +338,6 @@ mislim 13
 oči 13
 mjesto 13
 čini 13
-dugo 13
 ta 13
 bicikl 13
 poslije 13
@@ -661,6 +661,7 @@ Trebaš 7
 mala 7
 Mrzim 7
 3 7
+također 7
 vani 7
 pjevačica 7
 pravi 7
@@ -760,13 +761,13 @@ izgleda 6
 tjedna 6
 svake 6
 Magdalena 6
+Također 6
 trebaš 6
 sir 6
 mnoge 6
 Vam 6
 istinu 6
 njihov 6
-također 6
 unutra 6
 Kiša 6
 upravo 6
@@ -1127,7 +1128,6 @@ sva 4
 nova 4
 Ania 4
 zanima 4
-Također 4
 Piotr 4
 ponovno 4
 navečer 4
@@ -1138,6 +1138,7 @@ Tokijo 4
 čudno 4
 cijene 4
 pripada 4
+čekao 4
 O 4
 čemu 4
 govore 4
@@ -1621,7 +1622,6 @@ Gospođa 3
 stari 3
 Smatram 3
 bake 3
-čekao 3
 Znanstvenici 3
 10 3
 nosi 3
@@ -3828,8 +3828,6 @@ postale 1
 zapreka 1
 međunarodnoj 1
 promašio 1
-čekao/čekala 1
-Ste 1
 čekali 1
 veći 1
 međunarodnog 1
@@ -8992,3 +8990,4 @@ Stigla 1
 Gledam 1
 začine 1
 tjelo 1
+čekala 1

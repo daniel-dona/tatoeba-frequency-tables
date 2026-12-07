@@ -1,13 +1,13 @@
 es 312
 Eo 227
 yn 178
-rhen 162
+rhen 163
 di 125
 Tomos 110
 ill 107
 lla 95
 Ys 86
-Ill 85
+Ill 86
 Sa 83
 llo 73
 Lla 64
@@ -49,6 +49,7 @@ lw 16
 wol 16
 di'll 16
 ys 16
+Perch 15
 nonc 15
 gwstr 14
 ply 14
@@ -56,7 +57,6 @@ Mair 14
 e-dd 14
 wer 14
 Yn 13
-Perch 13
 llâ 13
 gas 13
 pab 13
@@ -84,10 +84,12 @@ gran 10
 Ô-g 10
 Saesonig 10
 Negyn 10
+munn 10
 nwstr 10
 ffager 10
 sempr 10
 fi 10
+es-ys 10
 ô 10
 puf 9
 paes 9
@@ -95,16 +97,15 @@ Tom 9
 mai 9
 ffeirth 9
 morth 9
-munn 9
 car 9
 cos 9
-es-ys 9
 cuseg 9
 ke 9
 dew 8
 mhod 8
 nôn 8
 dy 8
+twy 8
 barol 8
 Fair 8
 sa 8
@@ -126,7 +127,6 @@ ti 7
 agur 7
 No 7
 h-yddew 7
-twy 7
 Es-ty 7
 sulfent 7
 llinghedig 7
@@ -186,6 +186,7 @@ sig 5
 buf 5
 affrêner 5
 morif 5
+am 5
 fwy 5
 ffew 5
 deg 4
@@ -254,7 +255,6 @@ sabef 4
 ddewr 4
 saber 4
 opiniwn 4
-am 4
 ddorrf; 4
 lleif 4
 sencast 4
@@ -436,6 +436,7 @@ afant 2
 wiwant 2
 phaes 2
 ffithig 2
+es-sa 2
 nediwn 2
 curth 2
 aruin 2
@@ -546,6 +547,7 @@ Gwol-ty 2
 ddi'll 2
 Gwol'gw 2
 gwiw 2
+periglus 2
 richeid 2
 fadr 2
 rhebiddfent 2
@@ -779,7 +781,6 @@ wardd 1
 furdd 1
 digiddef 1
 phlanner 1
-es-sa 1
 funn 1
 ffuid 1
 Llifrath 1
@@ -1119,7 +1120,6 @@ widder 1
 Gwen 1
 Gwenith 1
 mascul 1
-periglus 1
 ffelicitar 1
 Dônig 1
 Llyn 1
@@ -1435,3 +1435,5 @@ ngwend 1
 phoden 1
 lleira-ty 1
 lleirath-gw 1
+nghirchwoll 1
+beriglus 1

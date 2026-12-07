@@ -1,6 +1,6 @@
 ad 186963
-n 154202
-d 114928
+n 154203
+d 114929
 ara 92903
 ay 71472
 i 65515
@@ -105,7 +105,7 @@ Tella 2922
 srint 2918
 teḥwaj 2904
 Silya 2887
-La 2881
+La 2880
 medden 2867
 amek 2865
 tura 2859
@@ -1781,6 +1781,7 @@ teddam 190
 ddant 190
 tmahled 190
 Wukud 189
+Axxam 189
 yettaru 189
 tawacult 189
 iseggasen 189
@@ -1790,7 +1791,6 @@ tcinwat 189
 trid 189
 wul-iw 189
 ayawurt 189
-Axxam 188
 yerr 188
 Yemmut 188
 twennaḍt 188
@@ -8530,7 +8530,6 @@ Yenna 34
 tadef 34
 Iwet-d 34
 tewtemt 34
-de 34
 Tecfa 34
 Ṭṭseɣ 34
 Urmeɣ 34
@@ -8721,6 +8720,7 @@ leḥwayeǧ 33
 telham 33
 t-yerran 33
 ɣefs 33
+de 33
 iḥemmel-ikent 33
 ulac-ik 33
 Tturaren 33

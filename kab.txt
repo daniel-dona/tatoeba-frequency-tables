@@ -1,37 +1,37 @@
-ɣer 176580
-ara 149183
-ad 119250
-i 108860
-Ur 89405
-n 86938
-d 76313
-Ad 63906
+ɣer 176581
+ara 149189
+ad 119260
+i 108869
+Ur 89409
+n 86942
+d 76314
+Ad 63907
 s 54072
-deg 42599
-ur 39479
+deg 42602
+ur 39480
 At 31747
-D 26504
+D 26506
 Tom 22900
 Amek 21995
-ar 20028
-ɣef 19203
-kan 15886
+ar 20029
+ɣef 19206
+kan 15889
 akk 15765
-akken 15002
+akken 15003
 ihi 13926
 amek 10805
-acu 10331
+acu 10333
 tura 10160
 kra 9983
 ma 9715
-Yella 9559
-ayen 9350
-seg 9106
+Yella 9560
+ayen 9351
+seg 9107
 yella 9000
 di 8692
 yiwen 8308
  8216
-aṭas 7383
+aṭas 7384
 dɣa 7186
 ilaq 7061
 am 6780
@@ -39,7 +39,7 @@ Tili 6742
 wamek 6291
 Mary 6179
 neɣ 6145
-aya 6104
+aya 6105
 win 5782
 Iɣil 5394
 I 5132
@@ -51,12 +51,12 @@ akka 4599
 Sidi 4353
 da 4315
 tidet 4305
-la 4124
+la 4126
 taqbaylit 4044
 fell-as 4011
 ay 3987
 nekk 3985
-Acimi 3925
+Acimi 3926
 La 3877
 yellan 3876
 teqbaylit 3874
@@ -71,13 +71,13 @@ yiwet 3343
 Mačči 3237
 yal 3189
 medden 3158
-wayen 3148
+wayen 3149
 Bɣiɣ 3113
 nniḍen 3015
 Ulac 2948
 Suq 2874
 Lliɣ 2848
-ass 2841
+ass 2842
 awal 2816
 yaya 2781
 Mazal 2779
@@ -88,7 +88,7 @@ Tawrirt 2653
 fell-i 2614
 Tura 2578
 ulac 2578
-uxxam 2562
+uxxam 2563
 anda 2561
 abrid 2542
 Bgayet 2511
@@ -113,14 +113,14 @@ ass-a 2235
 kečč 2211
 yakan 2208
 yelhan 2173
-Tella 2166
+Tella 2167
 iman-is 2158
 Aṭas 2149
-naɣ 2137
+naɣ 2138
 Xlifa 2132
-netta 2102
+netta 2104
 Melmi 2090
-Ayen 2089
+Ayen 2090
 Anda 2085
 armi 2073
 dakken 2059
@@ -148,7 +148,7 @@ taɣiwant 1784
 azekka 1776
 Boston 1772
 Tinzawatin 1763
-Ɣef 1750
+Ɣef 1751
 mmi-s 1749
 fell-ak 1729
 Tiznit 1724
@@ -245,8 +245,8 @@ Amalu 1422
 Taskriwt 1422
 Aweqqas 1419
 Ḥemmleɣ 1409
+Mi 1390
 gar 1390
-Mi 1388
 nettat 1385
 Mayas 1380
 fell-am 1373
@@ -291,7 +291,7 @@ yezmer 1136
 aman 1132
 ubrid 1132
 Ḥmed 1132
-yiman-is 1123
+yiman-is 1124
 Ifrek 1097
 uqbel 1091
 dagi 1085
@@ -323,10 +323,10 @@ ddunit 982
 Dayen 982
 wacu 973
 azaliɣ 966
+truḥeḍ 965
 asmi 965
-truḥeḍ 964
 daɣen 960
-axeddim 958
+axeddim 959
 ḥedd 953
 baba 943
 tdanit 940
@@ -349,9 +349,9 @@ wussan 899
 tiɣremt 899
 melmi 896
 war 896
+lweqt 889
 yid-m 889
 zemreɣ 888
-lweqt 888
 wumi 884
 talwit 883
 iḥemmel 879
@@ -397,8 +397,8 @@ wexxam 770
 ufella 768
 waṭas 768
 Telliḍ 766
+dayen 765
 Si 765
-dayen 764
 txedmeḍ 759
 Tnudaḍ 753
 iseggasen 752
@@ -421,7 +421,7 @@ iḍ 719
 wiyaḍ 719
 yaru 719
 Azekka 717
-wasmi 714
+wasmi 715
 yemma-s 713
 yettaru 713
 aruɣ 713
@@ -480,8 +480,8 @@ Yenna-d 642
 nnig 641
 atan 637
 Ttxil-k 635
+ixeddem 634
 cukkeɣ 634
-ixeddem 633
 idlisen 632
 ketben 632
 inin 630
@@ -503,10 +503,10 @@ tama 615
 taru 615
 iban 614
 ssuqlent 614
+werǧin 613
 ddaw 613
 ttarunt 613
 Temrikt 612
-werǧin 611
 tiririt 611
 nketteb 611
 tebɣa 610
@@ -769,10 +769,10 @@ acimi 436
 Anida 435
 tmalizit 435
 amaynut 434
+yeffeɣ 434
 unebdu 434
 imawlan 434
 swaswa 434
-yeffeɣ 433
 ssuq 433
 tenna-d 432
 lfeṛḥ 432
@@ -837,16 +837,16 @@ wasif 402
 ruḥen 401
 wis 401
 yelli-s 401
+Wali 400
 tsusfem 400
-Wali 399
+ṭṭabla 399
 tagnit 399
 mary 399
-ṭṭabla 398
 xeddmeɣ 397
 nnif 397
 tefsut 396
 tḥemmleḍ 395
-yečča 393
+yečča 394
 wul-is 393
 akayad 393
 nečč 392
@@ -887,9 +887,9 @@ Waqil 381
 wannect-a 381
 tagmat 380
 yiman-nnes 379
+wacḥal 378
 tɣawsiwin 377
 qbel 377
-wacḥal 377
 tilajuṛin-nni 377
 ttwaliɣ 376
 tukksa 376
@@ -908,20 +908,20 @@ Nettat 374
 iɣef 373
 tidett 373
 afrux 373
+yiman-iw 373
 d-yewwi 373
 taxsayt-nni 373
 yessin 371
 Ččiɣ 371
 Bezzaf 371
-yiman-iw 371
 Ttxil-m 370
 tisselbi 370
 Iruḥ 369
 truḥem 367
+icebḥen 367
 ṭṭaq 367
 Wid 367
 yedrimen 366
-icebḥen 366
 tifrat 366
 Kaysa 366
 tɣawla 366
@@ -1052,7 +1052,8 @@ Kuku 318
 Taka 318
 tlawin 317
 Azul 317
-Tesɛa 316
+Tesɛa 317
+iman-nneɣ 316
 akin 316
 teẓgi 316
 Meslayen 316
@@ -1060,7 +1061,6 @@ amured 316
 anbac 316
 aneggaru 315
 Yerra 315
-iman-nneɣ 315
 dqiqa 315
 agrireb 315
 yettmeslay 314
@@ -1192,10 +1192,10 @@ Umendil 287
 ansi 285
 Err 285
 tecbeḥ 283
+Muqel 283
 Yiwet 283
 wedrar 283
 kunwi 283
-Muqel 282
 Sarameɣ 282
 Marikan 282
 tewwiḍ 282
@@ -1317,13 +1317,14 @@ susfen 254
 ruḥent 253
 Acuɣeṛ 253
 widak 253
+ssaɛa 253
 Isem-is 252
 taddart-nni 252
-ssaɛa 252
 ziɣ 252
 Tin 252
 almi 252
 tsusfeḍ 252
+laẓ 251
 Wehmeɣ 251
 Fiḥel 251
 telmanit 251
@@ -1334,7 +1335,6 @@ Mass 250
 zzin 249
 yugi 249
 lḥif 249
-laẓ 249
 igerrez 248
 tusnakt 248
 iɣab 248
@@ -1395,9 +1395,9 @@ tmerrḥem 238
 Tezwawt 238
 tmerrḥemt 238
 Twalaḍ 237
+Tezga 237
 teɣzi 237
 wallen-is 236
-Tezga 236
 d-tiniḍ 235
 d-taseḍ 235
 akal 235
@@ -1414,13 +1414,13 @@ teg 234
 iceṭṭiḍen-nni 234
 yuran 233
 teẓra 233
+Yyaw 233
 fhimeɣ 233
 deg-k 233
 yiri 233
 rray 233
 tafeḍ 233
 d-yeqqar 232
-Yyaw 232
 ufus-is 232
 lebda 232
 Tebɣam 232
@@ -1536,6 +1536,7 @@ Da 215
 teddiḍ 215
 yewwas 215
 ibawen-nni 215
+qqareɣ 214
 Ansi 214
 uɣalen 214
 tudert-iw 214
@@ -1547,7 +1548,6 @@ ddellaɛ-nni 214
 leqlul-nni 214
 Maci 214
 lleft-nni 214
-qqareɣ 213
 yettili 213
 meqqer 213
 Tessen 213
@@ -1687,6 +1687,7 @@ wudem-is 200
 umineɣ 200
 nḥewweṣ 200
 tɣab 200
+isehlen 199
 ul-iw 199
 ass-agi 199
 iḍ-a 199
@@ -1697,7 +1698,6 @@ tezzimt 199
 zzint 199
 Ddiɣ 198
 arrac 198
-isehlen 198
 yinig 198
 asefk 198
 tɣabem 198
@@ -1764,6 +1764,7 @@ tɣabemt 193
 sehhlent 193
 yeddhem 193
 tezzim 193
+rewlen 192
 ddunt 192
 allen-is 192
 lmizan 192
@@ -1776,7 +1777,6 @@ Ini-as 192
 ɣer-sen 192
 tsehhlemt 192
 neddhem 192
-rewlen 191
 Ččant 191
 Nna 191
 teddhem 191
@@ -1922,6 +1922,7 @@ teddehmeḍ 178
 tament-nni 178
 tadellaɛt-nni 178
 tameqrunt-nni 178
+Ggummaɣ 177
 swayes 177
 Argaz 177
 tuqqna 177
@@ -1933,7 +1934,6 @@ tallit 177
 » 177
 tagduda 177
 ttxil-m 177
-Ggummaɣ 176
 Yif-it 176
 yusa-d 176
 taweḍ 176
@@ -1964,6 +1964,7 @@ lḥiḍ 174
 bab 174
 taɣect 174
 Mazal-it 174
+yettxemmim 174
 Truḥeḍ 174
 teṭṭef 174
 ternuḍ 174
@@ -1982,7 +1983,6 @@ agersal-nni 174
 Internet 173
 Sin 173
 Ddeqs 173
-yettxemmim 173
 nṛuḥ 173
 serseɣ 173
 tifyar 173
@@ -2123,6 +2123,7 @@ Iqbayliyen 165
 Imir-n 165
 umalu 165
 Teqqim 165
+Segmi 165
 nfakk 165
 taliččit-nni 165
 takakit-nni 165
@@ -2134,7 +2135,6 @@ yaɣ 164
 ssinima 164
 ifassen 164
 ilem 164
-Segmi 164
 trewleḍ 164
 tifirest-nni 164
 tabeṛquqt-nni 164
@@ -2384,6 +2384,7 @@ lxiq 149
 wuccen 149
 terfed 149
 tɛerḍem 149
+tebɣi 149
 Yeẓra 149
 teččimt 149
 temmeslayeḍ 149
@@ -2398,7 +2399,6 @@ yuli 148
 Ttxil-kent 148
 Ttif 148
 Tettwaliḍ 148
-tebɣi 148
 azzleɣ 147
 tameɣra 147
 yali 147
@@ -2421,6 +2421,7 @@ zzheṛ 146
 walin 146
 Werɛad 146
 takatut 146
+yiman-nneɣ 146
 nejmeɛ 146
 Ddmeɣ-d 146
 tabgaytit 146
@@ -2438,7 +2439,6 @@ weɣrum 145
 Fket-as 145
 terrem 145
 Tuzzel 145
-yiman-nneɣ 145
 unelmad-nni 145
 muqlent 145
 tbulgarit 145
@@ -2526,6 +2526,7 @@ isallen 141
 Yesεa 141
 ccakula 141
 usaru 141
+lḥess 141
 teɛriḍ 141
 wansi 141
 teffir 141
@@ -2543,7 +2544,6 @@ Qqel 140
 uzniq 140
 Neɣ 140
 tarda 140
-lḥess 140
 sdaxel 140
 yesεi 140
 trewlemt 140
@@ -2879,6 +2879,7 @@ tturaren 128
 Sya 128
 usafag 128
 tutlayt-nneɣ 128
+t-yexdem 128
 d-iban 128
 Iḍ 128
 Ttazzalen 128
@@ -2917,7 +2918,6 @@ tawim 127
 tudert-ik 127
 Ili-k 127
 arraz 127
-t-yexdem 127
 Ɛica 127
 Lḥu 127
 sriḥeɣ 127
@@ -3233,6 +3233,7 @@ azzlen 116
 Zzi 116
 newwiḍ 116
 Tewwḍeḍ 116
+yimalas 116
 Truḥem 116
 Ɛetman 116
 tesraffgem 116
@@ -3253,7 +3254,6 @@ zzher 115
 Rremt 115
 Tettbaneḍ-d 115
 tibṣelt 115
-yimalas 115
 tazzel 115
 nerfed 115
 tezwireḍ 115
@@ -3598,6 +3598,7 @@ Berrnen 107
 tadegta 107
 tasetwelt 107
 akassis-nni 107
+yugaren 106
 tkerkas 106
 ɣiwleɣ 106
 Tokyo 106
@@ -3646,7 +3647,6 @@ qqilen 106
 Tḥewweṣ 106
 Yettɛedday 106
 timesna 106
-yugaren 105
 Muqleɣ 105
 zeddigen 105
 wegris 105
@@ -4230,6 +4230,7 @@ meqqret 98
 yettamen 98
 ẓṛiɣ 98
 Ifukk 98
+Tenwiḍ 98
 tɛeddaḍ 98
 lbiru 98
 tutlayt-nsen 98
@@ -4356,7 +4357,6 @@ awengim 98
 asidles 98
 taktunya 98
 taɣect-is 97
-Tenwiḍ 97
 ɛni 97
 neɣṣeb 97
 takeṛṛust-is 97
@@ -4534,6 +4534,7 @@ Ttazzalemt 96
 ɣiwlen 96
 Tɣawleḍ 96
 ɣawleɣ 96
+ɣawlen 96
 Ɛejlemt 96
 Ɛejlen 96
 Tɛejjleḍ 96
@@ -4651,7 +4652,6 @@ Taxribt 95
 telḥimt 95
 Zeggir 95
 Izeggir 95
-ɣawlen 95
 ɛejleɣ 95
 Nɛejjel 95
 nunag 95
@@ -4940,6 +4940,7 @@ awraɣ 92
 weqjun 92
 yes-sen 92
 temɣart 92
+wurti 92
 ufan 92
 leḥzen 92
 tettmeslayeḍ 92
@@ -5035,7 +5036,6 @@ asentel 91
 tzeqqa 91
 alemmas 91
 Nutenti 91
-wurti 91
 d-qqareɣ 91
 Nnig 91
 Yiqbayliyen 91
@@ -6079,6 +6079,7 @@ Tmuqlemt 70
 tafeggagt 70
 tanɣafeqt 70
 abendeq 70
+d-mmektiɣ 69
 Teǧǧa 69
 Imcac 69
 tabyirt 69
@@ -6131,7 +6132,6 @@ asefrek 69
 d-uɣent 69
 tafṛensist 69
 ariḥan 69
-d-mmektiɣ 68
 yimawlan-ik 68
 Jjmeɣ 68
 d-yasen 68
@@ -6165,6 +6165,7 @@ aderɣal 68
 ukessar 68
 Yenna 68
 tukerḍa 68
+tezlit-a 68
 as 68
 anda-t 68
 yidurar 68
@@ -6211,7 +6212,6 @@ Tefka 67
 ijdiden 67
 Tameṭṭut-iw 67
 as-iniɣ 67
-tezlit-a 67
 ugrud-nni 67
 tmerwin 67
 akli 67
@@ -6509,6 +6509,7 @@ tagella 61
 terfiḍ 61
 yemdukal 61
 ugur-nni 61
+urar-a 61
 uzɣal 61
 yisteqsiyen 61
 Nugad 61
@@ -6566,7 +6567,6 @@ trennu 60
 inebgi 60
 yuɣalen 60
 yessawal 60
-urar-a 60
 ddu 60
 tfunast 60
 igḍaḍ 60
@@ -6579,6 +6579,7 @@ tekkseḍ 60
 Nniɣ-ak-d 60
 yettaɣ 60
 yessewhamen 60
+tefra 60
 Leqran 60
 taṣebḥit-a 60
 Aɣbel 60
@@ -6646,10 +6647,10 @@ ttrajuɣ 59
 teḥma 59
 zzat 59
 lqaε 59
+rray-is 59
 qessiḥen 59
 d-nuɣal 59
 Limmer 59
-tefra 59
 wayla-w 59
 ttili 59
 tigert 59
@@ -6699,7 +6700,6 @@ ilaq-aɣ 58
 lebḥeṛ 58
 tajewwaqt 58
 Ṭṭelyan 58
-rray-is 58
 anamek-is 58
 bɣuɣ 58
 nerbeḥ 58
@@ -6806,6 +6806,7 @@ tasa-w 57
 Teɛǧeb-iyi 57
 inmettiyen 57
 tmeɣriwin 57
+leɛmer-is 57
 yesgunfu 57
 adlis-is 57
 tettarra 57
@@ -6864,7 +6865,6 @@ amihaw 56
 iṣuṛdiyen 56
 ccɣel-ik 56
 tcennu 56
-leɛmer-is 56
 yestufa 56
 iḥemmel-itt 56
 temmug 56
@@ -7400,6 +7400,7 @@ yehlek 50
 teɣbula 50
 tizlatin 50
 tirrugza 50
+usɣar 50
 rennun 50
 Ini-asen 50
 unebdu-nni 50
@@ -7481,7 +7482,6 @@ ujenwi 49
 Yenna-iyi-d 49
 wulawen 49
 yekfu 49
-usɣar 49
 nekkenti 49
 Nnant-d 49
 ibeccicen 49
@@ -7585,6 +7585,7 @@ tegnit-nni 48
 teswiɛt-nni 48
 timsujjit 48
 Ardeqqal 48
+gmineɣ 48
 fehhmeɣ 47
 ugiɣ 47
 annect-ilat 47
@@ -7627,6 +7628,7 @@ tilin 47
 umḍiq 47
 Yettili 47
 Ttagadeɣ 47
+msakit 47
 gganen 47
 wassa 47
 heggaɣ 47
@@ -7729,7 +7731,6 @@ tgam 46
 allen-im 46
 ǧǧan 46
 lawan-nni 46
-msakit 46
 sin-nni 46
 teddreḍ 46
 Yerra-tt 46
@@ -7771,7 +7772,6 @@ Teqqimemt 46
 amakras 46
 asakal 46
 tiẓẓit 46
-gmineɣ 46
 yiman-ines 46
 Tiẓri 46
 tettuɣ 45
@@ -7888,6 +7888,7 @@ tessawḍemt 45
 tamellilt 45
 Rufqen 45
 Tga 45
+dagini 45
 yidulaṛen 45
 yiman-inu 45
 tefṛensist 45
@@ -8043,6 +8044,7 @@ bnin 43
 Awwah 43
 warraw-nwen 43
 tiɣimit 43
+Kraḍ 43
 tamerkantit 43
 rruẓ 43
 3 43
@@ -8114,7 +8116,6 @@ waccaren-is 43
 ayekfi 43
 Zzenzen 43
 Tmenɣast 43
-dagini 43
 Ahil-agi 43
 yimsismeḍ 43
 usuten 43
@@ -8150,7 +8151,6 @@ yefka-d 42
 teflukt 42
 yeǧǧa-d 42
 tezmert-iw 42
-Kraḍ 42
 Jack 42
 uqjun-iw 42
 yumsen 42
@@ -8671,6 +8671,7 @@ wureɣ 38
 Tiɣilt 38
 tebratin 38
 ixellṣen 38
+Bdu 38
 wezɣal 38
 d-yekkes 38
 tettak-d 38
@@ -8808,7 +8809,6 @@ yessehbal 37
 tɛummeḍ 37
 d-iruḥ 37
 Azgen 37
-Bdu 37
 Tettbineḍ-d 37
 assirem 37
 lbiru-inu 37
@@ -9023,6 +9023,7 @@ tmeslayeḍ 35
 yimawlan-nwen 35
 was 35
 Tettaru 35
+ttrun 35
 iceṭṭiḍen-iw 35
 ulayɣer 35
 Swan 35
@@ -9062,6 +9063,7 @@ Isem 35
 Tafukt 35
 nettamen 35
 uɣen-d 35
+slan 35
 Tewɛeṛ 35
 wafriwen 35
 ilef 35
@@ -9203,7 +9205,6 @@ tasekkurt 34
 yesselmad 34
 sinima 34
 yerɣa 34
-ttrun 34
 Beddeɣ 34
 4 34
 nebda 34
@@ -9236,7 +9237,6 @@ tamaynutt 34
 Lhan 34
 warraw-nsen 34
 yufraren 34
-slan 34
 d-tekkreḍ 34
 taneblalt 34
 Tafransist 34
@@ -9401,6 +9401,7 @@ d-tettas 33
 ruɣ 33
 d-tekkiḍ 33
 ssqedcen 33
+tnadiḍ 33
 Anamek 33
 idlisen-is 33
 asefru-nni 33
@@ -9581,7 +9582,6 @@ usuqel 32
 nemεin 32
 ijerḥen 32
 laṣel 32
-tnadiḍ 32
 yewḥel 32
 Teqqen 32
 tmagit 32
@@ -9682,6 +9682,7 @@ tettrajuḍ 32
 tessiwel 32
 d-yecliɛ 32
 Meyyzeɣ 32
+Tenwa 32
 taẓallit 32
 aramsu 32
 amnen 32
@@ -9862,7 +9863,6 @@ imawlan-im 31
 Inem 31
 Slan 31
 skiddiben 31
-Tenwa 31
 d-tawi 31
 Ayyur 31
 Ttwalin 31

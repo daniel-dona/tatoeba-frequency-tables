@@ -5,17 +5,17 @@ di 239
 Tom 229
 Ziri 225
 i 215
-Ma 171
+Ma 172
 ar 156
 Mani 153
 war 128
-Necc 121
+Necc 123
 Min 117
 Wer 117
 Qa 110
 zi 107
+ɣer 106
 War 105
-ɣer 105
 Ad 103
 wer 100
 Ttuɣa 93
@@ -25,9 +25,9 @@ taddart 87
 da 85
 aṭṭas 78
 Man 69
+ 68
 din 68
 min 67
- 67
 deg 65
 Wi 64
 ḏ 59
@@ -36,6 +36,7 @@ qa 58
 ɣa 55
 as 51
 a 51
+tamaziɣt 50
 ked 49
 Netta 48
 ssineɣ 48
@@ -58,7 +59,6 @@ x 39
 Xseɣ 38
 tameccit 38
 yella 37
-tamaziɣt 34
 xseɣ 34
 Mamek 33
 ijjen 33
@@ -80,13 +80,13 @@ Neccin 26
 sa 25
 kid-i 25
 ɣer-i 25
+tella 25
 zeg 24
 cem 24
 nican 24
 Walu 24
 Rima 24
 ci 24
-tella 24
 Ssneɣ 23
 cemm 23
 s 23
@@ -299,6 +299,8 @@ taggurt 8
 Iraḥ 8
 amaynu 8
 kul 8
+Tamaziɣt 8
+ami 8
 aweddar 8
 Ijjen 8
 iḍlisen 8
@@ -337,7 +339,6 @@ maṛṛa 7
 xarebbi 7
 Qqen 7
 ṯawwarṯ 7
-ami 7
 Mala 7
 Yudef 7
 Nuca-s 7
@@ -381,11 +382,12 @@ Cem 6
 c 6
 amezruy 6
 Mari 6
+Ssiwer 6
+Ssiwel 6
 ṯeggiḏ 6
 ḏa 6
 uxxam 6
 iṯ 6
-Tamaziɣt 6
 baba-s 6
 yi 6
 Yeqqim 6
@@ -409,6 +411,7 @@ yelmed 6
 la 6
 ifilmawen 6
 izelwaɣ 6
+Ɣra 6
 ccikulati 6
 ittett 6
 tasarjemt 6
@@ -500,7 +503,6 @@ afessay 5
 tanfust-nni 5
 texseɣ 5
 umkan 5
-Ɣra 5
 iḍgiḍ 5
 texs 5
 aẓelmaḍ 5
@@ -510,6 +512,7 @@ lluẓeɣ 5
 Zemreɣ 5
 Inzar-inu 5
 ujren 5
+Lmed 5
 Yefsiy 5
 Ramḍan 5
 llin 5
@@ -521,6 +524,7 @@ tedwled 5
 timeslemt 5
 teriẓ 5
 nniḍen 5
+teẓrid 5
 s-leɛqel 5
 ṭṭseɣ 5
 t-yenɣin 5
@@ -570,10 +574,8 @@ Axxam 4
 Ssireḏ 4
 Ḏ 4
 ict 4
-Ssiwer 4
 ṯessneḏ 4
 ṯedjiḏ 4
-Ssiwel 4
 Ɣari 4
 wergaz 4
 Yejja 4
@@ -658,7 +660,6 @@ ubrid-nes 4
 ssufuɣ 4
 Ẓriɣ 4
 udem 4
-Lmed 4
 Tteḥakiɣ 4
 awal-nes 4
 tamɣart 4
@@ -698,7 +699,6 @@ asent 4
 tennam 4
 tennamt 4
 kid-nneɣ 4
-teẓrid 4
 nelli 4
 Ɣir 4
 Lemdeɣ 4
@@ -808,6 +808,7 @@ yeǧa 3
 Ṯeraḥeḏ 3
 ṯetaddreḏ 3
 yeddar 3
+Ssawareɣ 3
 akḏ 3
 Arẓem 3
 Qqaɛ 3
@@ -874,6 +875,7 @@ Yidir 3
 amkan 3
 lkbayl 3
 usegnaf 3
+Taninna 3
 iseggwasen 3
 ṯenni 3
 Sell 3
@@ -938,6 +940,7 @@ uzil 3
 nraḥ 3
 ameḥḍar 3
 Uyureɣ 3
+tessawal 3
 inzar-nnec 3
 Ẓriɣ-tt 3
 Ggudeɣ 3
@@ -976,6 +979,7 @@ yenni 3
 missa 3
 tecqa 3
 tecca 3
+ttuɣa-tt 3
 Timmy 3
 iwala 3
 Imun 3
@@ -1138,6 +1142,7 @@ aksum 2
 Tafunast 2
 Siwel 2
 sfeṛḥeɣ 2
+tessawar 2
 isewweq 2
 yedja 2
 tabadut 2
@@ -1271,7 +1276,6 @@ ifiɣriwen 2
 Imselmen 2
 tetten 2
 yeddaẓ 2
-Ssawareɣ 2
 miccuw 2
 d-acmřař 2
 triku 2
@@ -1454,6 +1458,7 @@ Ittxes 2
 ṯesiwleḏ 2
 ṯɛreḏ-dd 2
 tameɣra 2
+lemdeɣ 2
 Neddheɣ 2
 Iri 2
 ixefnnek 2
@@ -1462,6 +1467,7 @@ Nettxes 2
 Rar 2
 imḥḍaren 2
 Qaɛ 2
+Ssawaleɣ 2
 ruxa 2
 zefzafi 2
 Tiwecca 2
@@ -1600,7 +1606,6 @@ traḥed 2
 zureɣ 2
 s-ixef-inu 2
 Uḥleɣ 2
-tessawal 2
 uwweyeɣ 2
 Tettɛawaned 2
 yujren 2
@@ -1703,7 +1708,6 @@ tadeffuyt 2
 ɣeriɣ 2
 ssuq 2
 tarsa 2
-ttuɣa-tt 2
 yettɣab 2
 Iqqara 2
 uzraf 2
@@ -2218,7 +2222,6 @@ ggʷasif 1
 iɣeẓran 1
 imeddukkar 1
 ira 1
-tessawar 1
 x-as 1
 Sneɣ 1
 id-usiɣ 1
@@ -3264,7 +3267,6 @@ s-tidet 1
 Yuragen 1
 ilmed 1
 tarumanyt 1
-Taninna 1
 iɛwwen 1
 Yezzenz 1
 tunubil-nes 1
@@ -3428,7 +3430,6 @@ tunubilnes 1
 ṯeswaleḏ 1
 ṯellam 1
 Yemma 1
-lemdeɣ 1
 nḍu 1
 Ittusu 1
 Ittarja 1
@@ -3484,7 +3485,6 @@ Rebbi 1
 uc 1
 ṣbaṛ 1
 tkeyyafeḏ 1
-Ssawaleɣ 1
 tajabunit 1
 selleɣ 1
 Issek 1
@@ -5304,3 +5304,13 @@ yernu 1
 yeqbel 1
 iɛjeb-as 1
 Tiziri 1
+filem-a 1
+Tus-dd 1
+Japun 1
+tmeẓyent 1
+Rmed 1
+Ssemras 1
+tedja 1
+Tessiwer 1
+Tessiwel 1
+remdeɣ 1

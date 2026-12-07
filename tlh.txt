@@ -4,7 +4,7 @@ ghaH 2069
 'oH 1682
 Hol 1448
 je 1303
-Hoch 1188
+Hoch 1189
 me'rIy 928
 'ej 865
 neH 813
@@ -13,8 +13,8 @@ law' 766
 vIneH 674
 naDev 650
 vay' 649
-pagh 634
-qatlh 628
+pagh 635
+qatlh 629
 DaH 597
 nuq 583
 wa' 579
@@ -37,7 +37,7 @@ puH 388
 net 387
 DaHjaj 381
 chu' 379
-SoH 376
+SoH 378
 tu'lu' 366
 Duj 366
 cha' 359
@@ -54,7 +54,7 @@ latlh 294
 chaq 292
 bIQ 280
 vIghaj 277
-paq 276
+paq 277
 tera' 275
 'ar 271
 wa'Hu' 263
@@ -144,9 +144,9 @@ DuSaQ 120
 QIn 120
 po 119
 chaw' 119
+vImuSHa' 118
 motlh 117
 SoSwI' 117
-vImuSHa' 117
 lalDan 117
 'amerI'qa' 117
 ghaHbe' 116
@@ -446,13 +446,13 @@ vItlhutlh 44
 Quj 44
 SIbI'Ha' 44
 yap 43
+Qob 43
 mu'tlhegh 43
 ba'taH 43
 jaSHa' 43
 QaQqu' 42
 bo'Degh 42
 Qong 42
-Qob 42
 roD 42
 wovmoHwI' 42
 Su'ghar 42
@@ -510,6 +510,7 @@ nep 37
 qachvam 37
 ray' 37
 wanI'vam 37
+nojwI' 37
 puqloDwI' 36
 bal 36
 ngeD 36
@@ -529,7 +530,6 @@ luSov 36
 ghu'vam 36
 Dalegh'a' 36
 ratlh 36
-nojwI' 36
 QeH 35
 vIta' 35
 bej 35
@@ -665,6 +665,7 @@ lugh 28
 ngop 28
 ghu' 28
 boneH'a' 28
+tlhab 28
 buqwIj 28
 Qun'a' 28
 HIch 28
@@ -693,7 +694,6 @@ parHa'qu' 27
 taw 27
 qun 27
 He 27
-tlhab 27
 vavoy 27
 yIchaw' 27
 DIghaj 27
@@ -1152,6 +1152,7 @@ Sumbogh 16
 beb 16
 be'nI'lI' 16
 HIghoS 16
+'u' 16
 bep 16
 DaneHbogh 16
 mamej 16
@@ -1222,7 +1223,6 @@ lutvam 15
 mu'ghomvam 15
 Dayaj'a' 15
 jon 15
-'u' 15
 vISIv 15
 mumuS 15
 rurbe' 15
@@ -1429,6 +1429,7 @@ qelI'qam 13
 ghItlhwI'wIj 13
 qachDaj 13
 qachvamDaq 13
+qachmey 13
 ghommaj 13
 loDHom'e' 13
 vengvam 13
@@ -1534,7 +1535,6 @@ bInep 12
 DuHbe' 12
 ravDaq 12
 be''e' 12
-qachmey 12
 qonlI' 12
 ngeDbe' 12
 Dochmeyvetlh 12
@@ -2299,6 +2299,7 @@ QemjIq 8
 vIngev 8
 laDta' 8
 neHchugh 8
+qo'vam 8
 vIcheghnIS 8
 Qaw' 8
 ghoghlIj 8
@@ -2574,7 +2575,6 @@ ghItlhvam 7
 HIqvam 7
 DIrDaj 7
 be'Hom'e' 7
-qo'vam 7
 vetlh 7
 vISuchDI' 7
 lujpu' 7
@@ -6334,6 +6334,7 @@ yaH'ach 3
 'ughDuq 3
 qaytu'pu''e' 3
 'antonyo 3
+Dubavbe' 3
 luSop'a' 3
 yu'rIy 3
 bIQong'a' 3
@@ -9820,6 +9821,7 @@ QallaH'a' 2
 SujatlhlaH 2
 maQen 2
 jIrup 2
+tlhabbe'chugh 2
 SIghwI' 2
 lo'ra 2
 tramp 2
@@ -9996,5 +9998,3 @@ meqtej 2
 QISmaSmo' 2
 qaStaHvIQ 2
 lengtaH 2
-DechchoH 2
-chen'e' 2

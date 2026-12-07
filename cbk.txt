@@ -1,21 +1,21 @@
-yo 1083
-Tom 755
-si 733
+yo 1084
+Tom 757
+si 735
 de 720
-Ya 717
+Ya 718
 tu 716
 na 695
-el 635
-ya 628
+el 636
+ya 630
 le 426
 ta 341
 Ta 302
-cunel 242
+cunel 244
 No 240
 quiere 235
 maga 217
 un 208
-Tiene 206
+Tiene 207
 cosa 199
 cun 194
 cumigo 167
@@ -40,7 +40,7 @@ suyo 88
 del 86
 habla 86
 para 85
-hace 82
+hace 83
 andá 80
 casa 79
 con 78
@@ -48,8 +48,8 @@ Cosa 77
 Puede 75
 Por 73
 cunele 73
+Bien 70
 silá 70
-Bien 69
 lang 68
 mirá 68
 y 67
@@ -65,15 +65,15 @@ Hinde 60
 pa 60
 dale 59
 cuneste 58
-tuyu 57
+tuyu 58
 cunese 57
 quedá 56
 suyu 56
 De 55
+cunaquel 55
 ele 54
 ba 54
 mira 54
-cunaquel 54
 se 53
 por 53
 donde 52
@@ -88,8 +88,8 @@ coche 45
 aquí 45
 sila 43
 kame 42
+Quien 42
 gente 42
-Quien 41
 aquel 41
 años 41
 ese 40
@@ -99,9 +99,9 @@ Nuáy 38
 Hindê 37
 gayot 36
 cuento 36
+gato 36
 comprá 36
 cuchillo 36
-gato 35
 El 35
 dejá 34
 solo 34
@@ -111,8 +111,8 @@ aqui 32
 tata 32
 anda 32
 tomá 32
+perro 32
 sen 31
-perro 31
 olvidá 31
 todo 31
 Si 30
@@ -143,6 +143,7 @@ noche 25
 queda 25
 Yan 25
 tú 25
+agua 24
 amigo 24
 qué 24
 dia 24
@@ -150,7 +151,6 @@ vos 24
 llegá 23
 pelo 23
 Este 23
-agua 23
 Mas 23
 oí 23
 café 23
@@ -223,6 +223,7 @@ Todo 16
 carne 16
 mana 16
 toma 16
+olvida 16
 junto 15
 grande 15
 comigo 15
@@ -233,7 +234,6 @@ cosas 15
 llevá 15
 hindê 15
 Tú 15
-olvida 15
 pasa 14
 diútay 14
 aga 14
@@ -356,6 +356,7 @@ pato 10
 pescuezo 10
 calendario 10
 resollá 10
+encontra 10
 también 9
 regalo 9
 Amó 9
@@ -382,7 +383,7 @@ bebe 9
 unicornio 9
 pati 9
 compra 9
-encontra 9
+abri 9
 temprano 8
 culpa 8
 usa 8
@@ -434,7 +435,6 @@ sombrero 8
 di 8
 muri 8
 kamo 8
-abri 8
 decidi 7
 Masquín 7
 cambiá 7
@@ -529,6 +529,7 @@ estudiante 6
 agarrá 6
 bag 6
 reloj 6
+caliente 6
 Conoce 6
 sucedé 6
 diez 6
@@ -608,7 +609,6 @@ tené 5
 oficina 5
 quitá 5
 abajo 5
-caliente 5
 lumús 5
 gagamba 5
 nariz 5
@@ -794,6 +794,7 @@ Bonito 4
 caminá 4
 gusano 4
 Allergic 4
+botella 4
 almuerzo 4
 pugarán 4
 oraciones 4
@@ -977,7 +978,6 @@ Amarillo 3
 Cerrao 3
 ulí 3
 Aumentá 3
-botella 3
 fan 3
 anillo 3
 pesao 3
@@ -1037,6 +1037,7 @@ lumus 3
 principia 3
 juga 3
 saca 3
+Baka 3
 cajon 3
 embusterias 3
 facil 3
@@ -1422,7 +1423,6 @@ asegura 2
 Vene 2
 conejo 2
 fila 2
-Baka 2
 deja 2
 amistad 2
 gaha 2

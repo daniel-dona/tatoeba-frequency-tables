@@ -1,35 +1,35 @@
-je 6178
+je 6180
 sa 3816
-som 2978
-Tom 2692
-si 2491
+som 2984
+Tom 2696
+si 2497
 to 2222
-na 1942
+na 1944
 že 1616
-v 1586
-a 1479
+v 1587
+a 1481
 Je 894
-mi 874
-sú 851
-ako 727
+mi 875
+sú 855
+ako 728
 Čo 684
 čo 680
-má 660
+má 661
 To 655
 nie 632
 by 630
-do 615
-Som 606
+do 616
+Som 608
 ste 605
-po 549
+po 551
+s 528
 o 528
-s 527
-z 509
-veľmi 482
+z 510
+veľmi 483
 Prečo 473
 Mária 472
 Mám 445
-ti 424
+ti 425
 Ako 391
 sme 389
 Nie 388
@@ -39,10 +39,10 @@ Kde 354
 tu 344
 bol 340
 mestom 338
-aby 334
+aby 335
 ho 329
 za 319
-ťa 309
+ťa 316
 rád 303
 jej 268
 vás 265
@@ -57,27 +57,27 @@ mu 227
 ísť 225
 od 223
 Koľko 221
-všetko 218
+všetko 220
+alebo 216
 Chcem 215
 niečo 215
-alebo 215
 rada 212
 Toto 211
 Toma 211
 bola 209
 už 205
 ale 205
+vo 205
 hlavné 204
 Na 201
-vo 201
-ich 196
+ich 197
 deň 196
 tak 193
+Ja 191
 veľa 190
-Ja 188
+Dnes 185
 tam 184
 Myslím 183
-Dnes 183
 pravdu 182
 povedal 181
 Už 178
@@ -131,16 +131,16 @@ teba 123
 nás 122
 niekedy 122
 nám 122
+viac 121
 Viem 121
 On 120
-viac 120
 Ak 120
 Všetko 120
 Každý 119
 Sme 118
 Nikdy 118
+mňa 117
 doma 117
-mňa 116
 mám 116
 Nemám 116
 sám 115
@@ -149,9 +149,9 @@ tvoja 113
 toto 113
 Vieš 113
 Bola 113
+ty 112
 Ona 112
 Anna 112
-ty 111
 ktorý 111
 dobrý 111
 A 110
@@ -185,10 +185,10 @@ Všetci 93
 môže 93
 chceš 92
 Musím 92
+Nič 91
 rokov 90
 žije 90
 Povedz 90
-Nič 89
 Máme 89
 Viete 89
 moje 88
@@ -212,23 +212,23 @@ Ešte 83
 naozaj 83
 iba 82
 Hovoríte 82
+Milujem 81
 ráno 81
 svoju 81
 včera 81
 vždy 81
+pred 81
 mať 81
 Zajtra 81
 anglicky 80
-Milujem 80
 stále 80
 život 80
 list 80
-pred 80
+tým 80
 ak 79
 všetky 79
 dve 79
 medzi 79
-tým 79
 knihy 79
 Nemôžem 79
 Aká 78
@@ -239,8 +239,8 @@ Nikto 76
 odpoveď 76
 Videl 75
 deti 75
+ktorá 75
 jeden 74
-ktorá 74
 svoj 73
 chce 73
 túto 73
@@ -258,11 +258,11 @@ im 68
 Potrebujem 68
 dobrá 67
 lepšie 67
+všetkých 67
 každý 67
 Naozaj 67
 ľudí 66
 nemá 66
-všetkých 66
 školy 65
 Jeho 65
 vedieť 65
@@ -325,8 +325,10 @@ nápad 56
 nachádza 56
 Tomom 56
 váš 56
+dva 55
 sama 55
 Nechcem 55
+úplne 55
 tebou 54
 Bolo 54
 Myslel 54
@@ -339,7 +341,6 @@ skoro 53
 stojí 53
 noc 53
 sestra 53
-úplne 53
 Tu 53
 veľký 53
 Pozri 53
@@ -348,7 +349,6 @@ znova 52
 kúpil 52
 povedala 52
 prvý 52
-dva 51
 Môžeš 51
 musí 51
 môžem 51
@@ -395,6 +395,7 @@ syn 46
 chuť 46
 žiť 46
 Dobre 46
+Ľudia 46
 Kam 46
 peňazí 46
 Stále 46
@@ -404,7 +405,6 @@ Slovensku 46
 píše 45
 človeka 45
 často 45
-Ľudia 45
 ňu 45
 Rada 45
 „Nie 45
@@ -429,6 +429,7 @@ Európe 43
 správne 43
 týždeň 43
 šťastie 43
+ruky 43
 rady 43
 zmysel 43
 ním 42
@@ -475,7 +476,6 @@ svojich 39
 miesto 39
 nemôže 39
 zviera 39
-ruky 39
 Budem 39
 noci 39
 šesť 38
@@ -570,6 +570,7 @@ možné 33
 Človek 33
 mesiac 33
 Tieto 33
+okno 33
 jazykov 33
 nevidel 33
 jedlo 33
@@ -606,6 +607,7 @@ neskôr 31
 slovník 31
 dieťa 31
 nemôžem 31
+roky 31
 roku 31
 mali 31
 Veľa 31
@@ -630,7 +632,6 @@ takmer 30
 vieš 30
 koberec 30
 myslíte 30
-okno 30
 S 30
 istá 30
 napísal 30
@@ -712,7 +713,6 @@ priatelia 27
 ktorého 27
 Urobila 27
 pršať 27
-roky 27
 býva 27
 obľúbené 27
 podľa 27
@@ -807,6 +807,7 @@ nech 24
 svetlo 24
 manžel 24
 bolí 24
+Čím 24
 ženu 24
 stať 24
 odpovedať 24
@@ -842,13 +843,13 @@ prestať 23
 kľúče 23
 psy 23
 práce 23
-Čím 23
 sveta 23
 slova 23
 lístok 23
 nimi 23
 rozdiel 23
 najväčšie 23
+väzení 23
 študentka 23
 deväť 22
 Radšej 22
@@ -862,6 +863,7 @@ Otec 22
 dať 22
 zem 22
 mrkvu 22
+pripravený 22
 Bývam 22
 pije 22
 nedeľa 22
@@ -899,7 +901,6 @@ krajiny 21
 silný 21
 No 21
 stromy 21
-pripravený 21
 potom 21
 minulý 21
 nerozumiem 21
@@ -966,6 +967,7 @@ Tak 20
 sedí 20
 strednej 20
 portugalsky 20
+Vezmi 20
 pomaly 20
 Zabudla 20
 Indie 20
@@ -1000,6 +1002,7 @@ smutný 19
 vlakom 19
 ženatý 19
 Poďme 19
+dnu 19
 farby 19
 napísať 19
 krabicu 19
@@ -1021,14 +1024,12 @@ včas 19
 ľahko 19
 navštíviť 19
 rovná 19
-Vezmi 19
 streda 19
 koho 19
 lásku 19
 povedal: 19
 vedomý 19
 krv 19
-väzení 19
 „Ste 19
 vtáky 19
 asi 18
@@ -1049,7 +1050,6 @@ celé 18
 Žena 18
 horúco 18
 pomerne 18
-dnu 18
 piť 18
 Potom 18
 iný 18
@@ -1157,6 +1157,7 @@ preto 16
 Našiel 16
 jedna 16
 jednoduché 16
+Amerike 16
 mladý 16
 Mohol 16
 dole 16
@@ -1209,6 +1210,7 @@ kov 16
 zelenina 16
 učiteľom 16
 písmen 16
+pripravená 16
 kyticu 16
 medvede 16
 Počkám 16
@@ -1227,7 +1229,6 @@ gitare 15
 kam 15
 stanicu 15
 nebolo 15
-Amerike 15
 synov 15
 Musí 15
 žil 15
@@ -1290,7 +1291,6 @@ hrušky 15
 časti 15
 priezvisko 15
 slovesá 15
-pripravená 15
 mieste 15
 hudba 15
 sloveso 15
@@ -1301,6 +1301,7 @@ fajčiť 15
 Nevedela 15
 1 15
 cicavce 15
+dlhšie 14
 Japonska 14
 cestu 14
 stanica 14
@@ -1339,6 +1340,7 @@ vetu 14
 pripravení 14
 dôvodu 14
 tvojom 14
+svojou 14
 angličtina 14
 Existuje 14
 mŕtvy 14
@@ -1392,11 +1394,13 @@ doľava 14
 obrázok 14
 jahody 14
 pláva 14
+Sami 14
 bolesti 14
 pohľad 14
 smiať 14
 robíme 14
 Všade 14
+časť 14
 Slovenská 14
 hlúpa 14
 Zákaz 14
@@ -1407,8 +1411,8 @@ Drevo 14
 vrátila 14
 široké 14
 oko 14
+materiál 14
 Rys 14
-dlhšie 13
 Niet 13
 pekná 13
 väčšia 13
@@ -1445,12 +1449,12 @@ byt 13
 Nebuďte 13
 prídeš 13
 Nemôžeš 13
+Úplne 13
 zaujímavé 13
 muža 13
 plakať 13
 Nemal 13
 rozhodnutie 13
-svojou 13
 voľné 13
 Zostaň 13
 písať 13
@@ -1491,7 +1495,6 @@ more 13
 plody 13
 ostrovný 13
 grécky 13
-Sami 13
 skutočné 13
 Vtedy 13
 slovenčinu 13
@@ -1499,13 +1502,11 @@ Bratislave 13
 voľno 13
 väčšie 13
 konci 13
-časť 13
 slona 13
 nepoznám 13
 orechy 13
 Stratila 13
 Sovy 13
-materiál 13
 rovní 12
 nehovorí 12
 blízko 12
@@ -1686,7 +1687,6 @@ ovocia 11
 veria 11
 Tomovo 11
 kvet 11
-Úplne 11
 okná 11
 rakovinu 11
 Moji 11
@@ -1712,6 +1712,7 @@ odo 11
 slepá 11
 človeku 11
 svojimi 11
+Južnej 11
 východe 11
 Skoro 11
 Levy 11
@@ -1859,6 +1860,7 @@ význam 10
 vesmíre 10
 koláče 10
 menej 10
+strávil 10
 stretol 10
 hlavy 10
 tých 10
@@ -1937,6 +1939,7 @@ Bohu 10
 veverička 10
 Európy 10
 Vrátila 10
+vysoké 10
 Nepovedala 10
 mužstve 10
 Podarilo 10
@@ -1951,6 +1954,7 @@ Srí 10
 prevažne 10
 čias 10
 prezidenta 10
+pôvodom 10
 slovenská 10
 draka 10
 neexistuje 10
@@ -1971,6 +1975,7 @@ povolenie 9
 rodičov 9
 lete 9
 28 9
+Nenávidím 9
 vedie 9
 šálku 9
 Poľsko 9
@@ -2007,6 +2012,7 @@ Laurie 9
 neje 9
 týchto 9
 musia 9
+Ameriky 9
 cesnak 9
 jete 9
 stretnutí 9
@@ -2064,7 +2070,6 @@ záhradu 9
 ktorých 9
 nestačí 9
 nehovor 9
-Južnej 9
 Nerád 9
 ruke 9
 pijem 9
@@ -2075,6 +2080,7 @@ Pod 9
 správny 9
 vlastný 9
 zákonom 9
+hotová 9
 robím 9
 neďaleko 9
 nevidím 9
@@ -2145,7 +2151,6 @@ desiatej 9
 rozkošné 9
 luxembursky 9
 slepý 9
-vysoké 9
 Káva 9
 zvierat 9
 druhy 9
@@ -2166,7 +2171,6 @@ holandsky 9
 nemiluje 9
 mŕtva 9
 očervenel 9
-pôvodom 9
 delené 9
 prepojené 9
 prezident 9
@@ -2252,7 +2256,6 @@ slobodná 8
 sila 8
 cítiš 8
 voľný 8
-Ameriky 8
 Teším 8
 zaujíma 8
 John 8
@@ -2271,6 +2274,7 @@ zlá 8
 ústa 8
 špagety 8
 zmenil 8
+jedlom 8
 Vezmem 8
 rozhovor 8
 roztomilé 8
@@ -2309,7 +2313,6 @@ prečítal 8
 nefunguje 8
 potichu 8
 olej 8
-strávil 8
 jenov 8
 zlato 8
 spánok 8
@@ -2345,7 +2348,6 @@ kamene 8
 rozprávajú 8
 trpezlivosť 8
 zatiaľ 8
-hotová 8
 Psi 8
 Nepotrebujem 8
 Zatiaľ 8
@@ -2361,6 +2363,7 @@ naším 8
 Pije 8
 nestalo 8
 počula 8
+Vezmite 8
 otcom 8
 uhorky 8
 druhej 8
@@ -2481,6 +2484,7 @@ vlk 8
 cibuľu 8
 paradajka 8
 perie 8
+známe 8
 Burundi 8
 Slonoviny 8
 Sudánu 8
@@ -2573,6 +2577,7 @@ zábava 7
 zozname 7
 umelec 7
 Ján 7
+hotový 7
 vojny 7
 USA 7
 dočkať 7
@@ -2604,7 +2609,6 @@ nemôžeš 7
 jedenie 7
 kníhkupectve 7
 zistil 7
-jedlom 7
 zložitá 7
 hoteli 7
 pláž 7
@@ -2694,7 +2698,6 @@ Kanaďan 7
 silnú 7
 Očividne 7
 dostatok 7
-Vezmite 7
 Proste 7
 Napísala 7
 Ó 7
@@ -2857,6 +2860,7 @@ predala 7
 mozog 7
 banán 7
 juh 7
+chápem 7
 polievka 7
 hranice 7
 toalety 7
@@ -2877,7 +2881,6 @@ Tatrách 7
 dôležitejšia 7
 super 7
 kaša 7
-známe 7
 Ukrajiny 7
 Soul 7
 ležia 7
@@ -2945,7 +2948,6 @@ užitočné 6
 r 6
 nepriatelia 6
 Facebook 6
-Nenávidím 6
 macedónsky 6
 Anglicka 6
 nežije 6
@@ -2983,7 +2985,6 @@ Pracoval 6
 zobral 6
 Hovorte 6
 Páčia 6
-hotový 6
 nepáči 6
 priateľky 6
 kresťanstvo 6
@@ -3201,6 +3202,7 @@ Budúci 6
 ono 6
 Skôr 6
 okolí 6
+Chápem 6
 vzory 6
 Akým 6
 dúfam 6
@@ -3367,6 +3369,7 @@ Saudskej 6
 bezlepkové 6
 Azerbajdžanu 6
 Zimbabwe 6
+netopiere 6
 Šesť 6
 jemnú 6
 500 6
@@ -3401,6 +3404,7 @@ Brána 6
 charizmu 6
 tvrdení 6
 Bambus 6
+vši 6
 artritídu 6
 nebudú 5
 chlap 5
@@ -4027,7 +4031,6 @@ Mogadišo 5
 Addis 5
 Abeba 5
 Tanzánie 5
-netopiere 5
 mýlim 5
 Guiney 5
 Malawi 5
@@ -4058,6 +4061,7 @@ poetka 5
 republika 5
 ostrovom 5
 Uhorka 5
+bohatou 5
 aktívny 5
 kapitola 5
 vizitku 5
@@ -4094,6 +4098,7 @@ Silvestra 5
 priemer 5
 Cyprus 5
 sova 5
+Kliešte 5
 korisť 5
 liter 5
 nálady 5
@@ -4394,6 +4399,7 @@ mobil 4
 zvyknutý 4
 pil 4
 Mne 4
+nepatrí 4
 ceny 4
 hlúposti 4
 rozum 4
@@ -4619,7 +4625,6 @@ Pakistanu 4
 vážnom 4
 Oženil 4
 výborne 4
-Chápem 4
 Steny 4
 Nevieme 4
 nemyslí 4
@@ -4667,6 +4672,7 @@ mačiatko 4
 učiteľov 4
 Posledné 4
 Sotva 4
+komáre 4
 noviny 4
 nevráti 4
 cítil 4
@@ -4905,6 +4911,7 @@ vybrala 4
 pomarančov 4
 tiež“ 4
 teplota 4
+kúsok 4
 Motýle 4
 Udri 4
 pasie 4
@@ -5230,7 +5237,6 @@ púšť 4
 sad 4
 chrbta 4
 rozumieš 4
-bohatou 4
 významom 4
 pravá 4
 tip 4
@@ -5301,7 +5307,6 @@ spáč 4
 nekonečný 4
 Glezg 4
 neurobte 4
-Kliešte 4
 Honšu 4
 prieliv 4
 národná 4
@@ -5329,7 +5334,7 @@ geniálny 4
 Mandľa 4
 Hmat 4
 tunela 4
-vši 4
+Umívaj 4
 Prekvapuje 3
 orgánov 3
 týka 3
@@ -5438,6 +5443,7 @@ zožral 3
 voláte 3
 zajace 3
 splnil 3
+históriou 3
 republike 3
 Bohom 3
 zamestnancov 3
@@ -5472,6 +5478,7 @@ Emily 3
 stene 3
 zvieratách 3
 labuť 3
+Papier 3
 hrebeň 3
 plavkyňa 3
 Británie 3
@@ -5841,6 +5848,7 @@ nečakané 3
 „Aký 3
 istého 3
 používame 3
+Zavrel 3
 40 3
 spolupracovníkov 3
 vodič 3
@@ -6041,6 +6049,7 @@ odpoveďou 3
 podokenici 3
 množstva 3
 dôležitú 3
+dnešnej 3
 nepríjemné 3
 Zmenil 3
 skupine 3
@@ -6924,6 +6933,7 @@ ráno“ 3
 Maďar 3
 počúvala 3
 morča 3
+pohoria 3
 vzdáš 3
 turkický 3
 západogermánsky 3
@@ -6953,6 +6963,7 @@ dnešným 3
 nejako 3
 voľnej 3
 Najhoršie 3
+pohorie 3
 gramatických 3
 Súčasná 3
 turečtinu 3
@@ -6989,6 +7000,7 @@ talentovaný 3
 decembra 3
 „napríklad“ 3
 29 3
+doby 3
 Červené 3
 znamenajú 3
 prosím“ 3
@@ -7028,6 +7040,7 @@ hemoroidy 3
 Prestať 3
 farebný 3
 Február 3
+kliešte 3
 cicajú 3
 nerozumiem“ 3
 majstra 3
@@ -7279,7 +7292,6 @@ psiu 2
 Nikde 2
 fajčí 2
 splniť 2
-históriou 2
 spravodlivosti 2
 odpája 2
 Dušana 2
@@ -7332,7 +7344,6 @@ Strom 2
 tmavý 2
 Veľkú 2
 Július 2
-Papier 2
 Dievčatá 2
 kuchyni“ 2
 napíše 2
@@ -7519,6 +7530,7 @@ Rozprával 2
 zmien 2
 Prešla 2
 všimla 2
+Strávil 2
 dlhej 2
 minulej 2
 dave 2
@@ -7680,6 +7692,7 @@ Cukor 2
 nedýcha 2
 deaktivovať 2
 blogu 2
+prehovorili 2
 húsenice 2
 Páni 2
 Indonézii 2
@@ -7729,7 +7742,6 @@ naproti 2
 benzínu 2
 nezastaví 2
 logické 2
-nepatrí 2
 Odfotil 2
 používané 2
 varenie 2
@@ -7961,7 +7973,6 @@ deň“ 2
 napísaná 2
 veselé 2
 pravdivá 2
-Zavrel 2
 schodmi 2
 sťažoval 2
 nehral 2
@@ -8292,7 +8303,6 @@ ktorýmkoľvek 2
 bytosť 2
 vedomé 2
 55 2
-dnešnej 2
 predstavte 2
 odstráň 2
 ego 2
@@ -8406,6 +8416,7 @@ televízie 2
 biedne 2
 vanilkovú 2
 strávili 2
+nenalietali 2
 nijaký 2
 otázkou 2
 Varia 2
@@ -9361,7 +9372,6 @@ páli 2
 Pokračuj 2
 Trpezlivosť 2
 takáto 2
-chápem 2
 boji 2
 rečou 2
 smrteľné 2
@@ -9388,7 +9398,6 @@ bolelo 2
 nutné 2
 šokovaní 2
 rýchle 2
-kúsok 2
 momentálne 2
 plač 2
 elektrickej 2
@@ -9974,6 +9983,7 @@ príslovím 2
 mimozemšťan 2
 mimozemšťanka 2
 kupovať 2
+nenávidím 2
 šijem 2
 verejné 2
 centre 2
@@ -9988,13 +9998,3 @@ hrôza 2
 modernú 2
 hudobné 2
 žanre 2
-jazz 2
-heavy 2
-metal 2
-sport 2
-začiatkom 2
-vyhlásil 2
-členené 2
-Thajsko 2
-76 2
-vľavo 2

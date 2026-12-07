@@ -1,5 +1,5 @@
+ka 65
 i 65
-ka 64
 ke 60
 kanaka 36
 au 29
@@ -8,11 +8,11 @@ pua 21
 kēia 20
 liʻiliʻi 19
 ʻo 18
-ʻAʻole 15
+ʻAʻole 16
 Hāʻawi 13
 nui 13
+e 12
 E 12
-e 11
 he 11
 aliʻi 11
 ia 10
@@ -24,11 +24,11 @@ Ua 8
 niu 8
 ʻai 7
 nei 7
+ʻoe 7
+ma 7
 akua 7
 Ke 6
-ʻoe 6
 Makemake 6
-ma 6
 hīmeni 6
 ʻElua 5
 kāne 5
@@ -44,6 +44,7 @@ Keʻokeʻo 4
 ʻāpala 4
 me 4
 puke 4
+ʻōlelo 4
 hale 4
 I 4
 halepule 4
@@ -55,7 +56,6 @@ Maka 3
 mea 3
 haumāna 3
 kumu 3
-ʻōlelo 3
 kaʻa 3
 maikaʻi 3
 lāua 3
@@ -74,6 +74,7 @@ kula 2
 Loloa 2
 Honolulu 2
 manu 2
+mai 2
 keiki 2
 Hīmeni 2
 Kauka 2
@@ -88,6 +89,7 @@ Mahalo 2
 Koma 2
 ʻia 2
 hoʻomanaʻo 2
+nō 2
 maka 1
 Momona 1
 loa 1
@@ -120,7 +122,6 @@ keʻokeʻo 1
 lio 1
 wilikī 1
 wilikī ʻoe 1
-mai 1
 panakō 1
 pōloli 1
 Hana 1
@@ -213,3 +214,9 @@ kā 1
 Iudaio 1
 ʻala 1
 Lily 1
+lawa 1
+mākaukau 1
+hoʻokahi 1
+wale 1
+No 1
+hea 1

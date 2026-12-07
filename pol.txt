@@ -1,6 +1,6 @@
 się 17522
 nie 14936
-jest 14604
+jest 14605
 w 13170
 Tom 11520
 na 11041
@@ -14,7 +14,7 @@ To 4736
 Czy 4211
 mi 3853
 o 3655
-mnie 3647
+mnie 3648
 ma 3221
 co 3156
 On 3008
@@ -31,7 +31,7 @@ od 1895
 tak 1888
 był 1883
 Ona 1777
-Jestem 1671
+Jestem 1672
 go 1664
 już 1652
 ci 1559
@@ -62,7 +62,7 @@ przez 1084
 może 1075
 jestem 1052
 Jesteś 1032
-niż 1020
+niż 1021
 żeby 1014
 coś 1002
 mu 995
@@ -193,8 +193,8 @@ mówić 388
 twój 384
 nadzieję 381
 ojciec 380
+pieniądze 378
 Wiem 378
-pieniądze 377
 Musisz 376
 musi 375
 Byłem 374
@@ -1410,6 +1410,7 @@ prosto 59
 zawiera 59
 okolicy 59
 szkoła 59
+Miłość 59
 siódmej 59
 szczęśliwa 59
 Zwykle 59
@@ -1434,7 +1435,6 @@ byłam 59
 także 59
 osoby 58
 zęby 58
-Miłość 58
 Miło 58
 wątpliwości 58
 poczekać 58
@@ -2020,6 +2020,7 @@ pełni 41
 uczysz 41
 lewą 41
 ryba 41
+gotowa 41
 planuje 41
 jajka 41
 Koty 41
@@ -2076,7 +2077,6 @@ Brazylii 40
 własny 40
 warzywa 40
 zwyczaj 40
-gotowa 40
 Zróbmy 40
 pierwszej 40
 żonaty 40
@@ -4178,6 +4178,7 @@ rezerwację 18
 spóźniony 18
 lipca 18
 najwyżej 18
+Rozumiesz 18
 popełnić 18
 niektórzy 18
 choćby 18
@@ -4370,7 +4371,6 @@ Poczekam 17
 inteligentna 17
 pracowity 17
 zbytnio 17
-Rozumiesz 17
 rozwoju 17
 polityce 17
 gotówką 17
@@ -6318,6 +6318,7 @@ Jima 11
 policzki 11
 przedmiot 11
 Wstawaj 11
+ważniejsza 11
 spełniło 11
 wegetarianinem 11
 Spotykam 11
@@ -6870,7 +6871,6 @@ potrawy 10
 kawie 10
 dorosłych 10
 wiał 10
-ważniejsza 10
 dymu 10
 przyszłą 10
 hasło 10

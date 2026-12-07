@@ -1,9 +1,9 @@
 de 4861
  3844
 pas 3354
-es 3136
-a 2897
-la 2839
+es 3137
+a 2898
+la 2840
 un 2287
 lo 2124
 que 1751
@@ -11,10 +11,10 @@ Tom 1530
 Lo 1480
 Es 1436
 una 1432
-La 1070
+La 1071
 e 968
 son 909
-en 781
+en 782
 las 766
 per 765
 Soi 696
@@ -33,7 +33,7 @@ A 399
 mon 384
 çò 372
 me 333
-del 329
+del 330
 Tòm 310
 Siás 307
 aquò 290
@@ -415,6 +415,7 @@ cramba 37
 s'es 37
 jorns 37
 hens 37
+part 37
 trobat 37
 mond 37
 d'argent 37
@@ -426,7 +427,6 @@ díser 36
 passa 36
 viu 36
 fèsta 36
-part 36
 vas 36
 costat 36
 aima 36
@@ -645,6 +645,7 @@ jove 25
 sord 25
 dejà 24
 mau 24
+pluèja 24
 d'anar 24
 gara 24
 uei 24
@@ -673,7 +674,6 @@ aprèp 24
 meteissa 24
 riu 23
 tostemps 23
-pluèja 23
 sola 23
 dimenge 23
 sabon 23
@@ -4090,6 +4090,7 @@ vibre 4
 arsenal 4
 militar 4
 sorire 4
+santuari 4
 lavatz 4
 estrech 4
 copa 4
@@ -5455,7 +5456,6 @@ qu'apren 3
 portuguesa 3
 potent 3
 escalièrs 3
-santuari 3
 mèstre 3
 Sally 3
 cambiava 3
@@ -7154,6 +7154,7 @@ eroïna 2
 repararai 2
 rapèli 2
 enemiga 2
+roïna 2
 fruchas 2
 trapa 2
 tronçonadoira 2
@@ -9997,4 +9998,3 @@ creden 1
 Kiotò 1
 Ger 1
 trava 1
-n'estar 1

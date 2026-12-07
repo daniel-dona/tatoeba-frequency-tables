@@ -1,15 +1,15 @@
-le 15855
-es 11842
-un 9568
-de 8749
+le 15858
+es 11849
+un 9569
+de 8751
 ha 6532
-Le 6084
-Io 5720
-in 5440
-non 5354
+Le 6087
+Io 5721
+in 5441
+non 5357
 que 5179
 e 3643
-del 3413
+del 3414
 a 3398
 tu 3123
 Tom 3041
@@ -21,20 +21,20 @@ Il 1910
 lo 1892
 su 1860
 al 1840
-se 1790
+se 1791
 pro 1666
 con 1616
 ille 1543
 plus 1542
-mi 1378
+mi 1379
 pote 1348
-nos 1278
+nos 1280
 Nos 1172
 multo 1152
 esseva 1147
 iste 1110
-Tu 1103
-te 1092
+Tu 1105
+te 1093
 per 1089
 como 1066
 Illa 1007
@@ -43,7 +43,7 @@ Esque 893
 vole 856
 grande 838
 Iste 823
-illo 812
+illo 813
 era 791
 esser 733
 habeva 731
@@ -61,15 +61,15 @@ Un 611
 sape 610
 super 610
 isto 606
-Vos 591
-va 589
-tote 589
+Vos 592
+va 591
+tote 590
 tempore 589
 facer 571
 bon 570
 Non 567
+lingua 539
 In 538
-lingua 538
 si 531
 on 522
 illa 513
@@ -80,12 +80,12 @@ place 495
 sur 489
 parla 477
 illes 465
-mundo 463
+mundo 464
 vostre 460
 ama 449
 belle 449
 altere 446
-vita 443
+vita 444
 solmente 427
 ma 426
 toto 423
@@ -123,8 +123,8 @@ crede 298
 cosa 292
 Ha 286
 nihil 285
-nove 284
-Qui 280
+nove 285
+Qui 281
 annos 271
 libro 270
 personas 269
@@ -140,8 +140,8 @@ apud 253
 inter 251
 jam 250
 linguas 250
+amor 248
 — 247
-amor 246
 Como 244
 die 243
 durante 243
@@ -184,9 +184,9 @@ matre 191
 vider 190
 post 189
 Per 188
+prime 186
 cata 186
 hodie 186
-prime 185
 fin 185
 longe 185
 veritate 184
@@ -203,9 +203,9 @@ flores 170
 sta 167
 cognosce 166
 mar 166
+Proque 166
 alique 166
 mangiar 165
-Proque 165
 nocte 164
 nomine 164
 difficile 164
@@ -285,6 +285,8 @@ hora 120
 esserea 120
 Nostre 120
 Pote 120
+viver 120
+odia 120
 human 119
 quasi 119
 habita 119
@@ -293,8 +295,6 @@ sub 119
 sapeva 118
 vice 118
 trovar 118
-viver 118
-odia 118
 parte 117
 mie 116
 comenciava 116
@@ -304,11 +304,11 @@ possibile 115
 los 114
 sembla 114
 plen 114
+circa 113
 filio 113
 Multe 113
 Tatoeba 113
 perdite 113
-circa 112
 causa 112
 deveniva 112
 caffe 112
@@ -347,9 +347,9 @@ apprende 98
 da 97
 Nemo 97
 semper 97
+Hodie 96
 Cata 95
 debeva 95
-Hodie 95
 Pro 95
 question 94
 prender 94
@@ -394,6 +394,7 @@ esperanto 86
 pace 86
 iva 86
 interlingua 85
+libere 85
 timor 85
 verde 84
 filia 84
@@ -401,7 +402,6 @@ corpore 84
 vino 84
 trovava 84
 presso 84
-libere 83
 mercato 83
 jardin 83
 arbore 83
@@ -515,6 +515,7 @@ manos 64
 nemo 64
 parentes 64
 inseniante 64
+universo 64
 derecto 64
 gigantesc 64
 mille 64
@@ -527,7 +528,6 @@ reguarda 63
 Parla 63
 amabile 63
 parlava 63
-universo 63
 re 63
 verso 62
 dormi 62
@@ -611,6 +611,7 @@ frigido 55
 Sape 55
 fatigate 55
 perde 55
+necuno 55
 necessari 54
 Ora 54
 "Io 54
@@ -622,7 +623,6 @@ mente 54
 favorite 54
 compra 54
 antique 54
-necuno 54
 Bon 53
 completemente 53
 facto 53
@@ -753,6 +753,7 @@ considera 44
 oblidate 44
 entrava 43
 brun 43
+periculose 43
 incontrava 43
 animal 43
 village 43
@@ -781,7 +782,6 @@ functiona 42
 bibliotheca 42
 false 42
 sole 42
-periculose 42
 dolor 42
 pomos 42
 tante 42
@@ -842,6 +842,7 @@ artificial 40
 linguage 40
 exemplo 40
 pecunia 40
+adora 40
 dole 40
 integre 40
 sanguine 40
@@ -868,7 +869,6 @@ viros 39
 felicitate 39
 cambia 39
 modo 39
-adora 39
 obra 39
 glauc 39
 appella 39
@@ -909,6 +909,7 @@ triste 37
 essaya 37
 sequeva 37
 fructo 37
+centro 37
 simile 37
 ascolta 37
 arriva 37
@@ -930,7 +931,6 @@ antea 36
 reguardar 36
 remane 36
 exactemente 36
-centro 36
 Alicun 36
 arrivar 36
 cocina 36
@@ -1046,6 +1046,7 @@ car 31
 patiente 31
 cercava 31
 costume 31
+mori 31
 russo 31
 materne 31
 Alcun 31
@@ -1076,7 +1077,6 @@ hotel 30
 bicycletta 30
 relation 30
 cessava 30
-mori 30
 amate 30
 Germania 30
 inferno 30
@@ -1093,6 +1093,7 @@ levar 30
 platto 30
 regulas 30
 aures 30
+humanitate 30
 umbra 30
 solution 30
 longemente 30
@@ -1133,7 +1134,6 @@ extrememente 29
 habile 29
 possede 29
 besonia 29
-humanitate 29
 nubes 29
 pantalones 29
 monstra 29
@@ -1389,6 +1389,7 @@ complete 23
 potite 23
 permittite 23
 justitia 23
+Usque 23
 reunion 23
 fur 23
 eveniva 23
@@ -1449,7 +1450,6 @@ linea 22
 peso 22
 penna 22
 palatio 22
-Usque 22
 assatis 22
 rumpeva 22
 Papa 22
@@ -1461,6 +1461,7 @@ passos 22
 suffice 22
 pecia 22
 ingeniero 22
+universal 22
 superior 22
 transverso 22
 acceptate 22
@@ -1529,7 +1530,6 @@ cambiava 21
 alcohol 21
 incorrecte 21
 balla 21
-universal 21
 objecto 21
 septembre 21
 animas 21
@@ -4945,6 +4945,7 @@ oral 5
 hasta 5
 imbracia 5
 fortiar 5
+Chacos 5
 liberemente 5
 palea 5
 dece-sex 5
@@ -5736,7 +5737,6 @@ platteforma 4
 duceva 4
 fullar 4
 Museo 4
-Chacos 4
 32 4
 cavalleros 4
 turres 4
@@ -6031,6 +6031,7 @@ Don 4
 grilliate 4
 colliger 4
 bancomato 4
+gira 4
 salsicias 4
 250 4
 Isaac 4
@@ -7326,7 +7327,6 @@ fermero 3
 verdura 3
 cocleas 3
 Excellente 3
-gira 3
 kiosque 3
 Ponte 3
 Philippa 3
