@@ -1,32 +1,32 @@
-le 15858
-es 11849
-un 9569
-de 8751
-ha 6532
-Le 6087
-Io 5721
-in 5441
+le 15863
+es 11857
+un 9572
+de 8755
+ha 6533
+Le 6088
+Io 5727
+in 5443
 non 5357
 que 5179
 e 3643
 del 3414
 a 3398
 tu 3123
-Tom 3041
+Tom 3043
 Ille 2418
-me 2313
+me 2314
 io 2150
 vos 1911
 Il 1910
 lo 1892
 su 1860
-al 1840
+al 1839
 se 1791
 pro 1666
-con 1616
-ille 1543
+con 1617
+ille 1544
 plus 1542
-mi 1379
+mi 1380
 pote 1348
 nos 1280
 Nos 1172
@@ -48,15 +48,15 @@ era 791
 esser 733
 habeva 731
 Que 719
-debe 707
+debe 708
 blau 706
 Mi 695
-multe 693
+multe 694
 qui 665
 son 657
 Illes 647
 Isto 645
-Illo 614
+Illo 615
 Un 611
 sape 610
 super 610
@@ -82,7 +82,7 @@ parla 477
 illes 465
 mundo 464
 vostre 460
-ama 449
+ama 450
 belle 449
 altere 446
 vita 444
@@ -194,8 +194,8 @@ auto 183
 the 183
 alicun 181
 assi 178
+veni 177
 pais 176
-veni 176
 citate 176
 porta 175
 felice 170
@@ -347,8 +347,8 @@ apprende 98
 da 97
 Nemo 97
 semper 97
+Cata 96
 Hodie 96
-Cata 95
 debeva 95
 Pro 95
 question 94
@@ -454,6 +454,7 @@ Dice 73
 religion 73
 bastante 73
 Lo 72
+cattos 72
 secur 72
 cinque 72
 sposa 72
@@ -462,7 +463,6 @@ mano 71
 strata 71
 discurso 71
 spera 71
-cattos 70
 prefere 70
 accordo 70
 Francia 70
@@ -557,7 +557,6 @@ folle 60
 scribite 60
 aves 60
 costa 60
-Omne 60
 parlate 60
 visibile 60
 arabe 60
@@ -567,6 +566,7 @@ venite 59
 glacie 59
 jocar 59
 certe 59
+Omne 59
 habite 59
 sex 58
 haberea 58
@@ -605,6 +605,7 @@ collina 56
 canes 55
 partir 55
 nive 55
+"Io 55
 senso 55
 responsa 55
 frigido 55
@@ -614,12 +615,12 @@ perde 55
 necuno 55
 necessari 54
 Ora 54
-"Io 54
 clar 54
 finite 54
 brillante 54
 situation 54
 mente 54
+intende 54
 favorite 54
 compra 54
 antique 54
@@ -635,7 +636,6 @@ legite 53
 beltate 53
 film 53
 passa 53
-intende 53
 fenestra 53
 Terra 53
 inimico 52
@@ -695,6 +695,7 @@ dormir 48
 estate 48
 monte 48
 obscur 48
+capital 48
 dictionario 48
 cassa 48
 cavallo 48
@@ -707,7 +708,6 @@ perfecte 47
 questiones 47
 frigide 47
 perder 47
-capital 47
 rosas 47
 riviera 47
 calor 47
@@ -715,6 +715,7 @@ Nihil 47
 foreste 47
 famose 46
 Da 46
+Vamos 46
 sanitate 46
 parco 46
 comprender 46
@@ -729,7 +730,6 @@ vadeva 45
 voluntate 45
 successo 45
 Ben 45
-Vamos 45
 chef 45
 biber 45
 ave 45
@@ -767,6 +767,7 @@ octo 43
 structura 43
 merita 43
 passava 43
+Gratias 43
 probabilemente 43
 ris 43
 cabanas 43
@@ -789,7 +790,6 @@ dulce 42
 equipa 42
 audiva 42
 governamento 42
-Gratias 42
 pisces 42
 credeva 42
 articulo 42
@@ -812,10 +812,12 @@ lacrimas 41
 libertate 41
 portugese 41
 ira 41
+adora 41
 lassate 41
 bosco 41
 serie 41
 necessita 41
+mamma 41
 Trump 41
 glauchette 41
 retro 40
@@ -842,12 +844,10 @@ artificial 40
 linguage 40
 exemplo 40
 pecunia 40
-adora 40
 dole 40
 integre 40
 sanguine 40
 judeos 40
-mamma 40
 remos 40
 comenciate 39
 dansar 39
@@ -1057,6 +1057,7 @@ corbe 31
 Va 31
 appellate 31
 oceano 31
+amusante 31
 Pensa 31
 portava 31
 texto 31
@@ -1084,7 +1085,6 @@ basso 30
 fumar 30
 anniversario 30
 valor 30
-amusante 30
 pone 30
 ganiava 30
 continuava 30
@@ -1129,6 +1129,7 @@ ruito 29
 amicitate 29
 italiano 29
 Totes 29
+India 29
 recipite 29
 extrememente 29
 habile 29
@@ -1141,6 +1142,7 @@ Buddha 29
 leges 29
 intelligentia 29
 salata 29
+hebreo 29
 debera 29
 representa 29
 placia 29
@@ -1180,7 +1182,6 @@ social 28
 deos 28
 tecto 28
 passato 28
-hebreo 28
 Hic 28
 maio 28
 amicas 28
@@ -1212,7 +1213,6 @@ curte 27
 dur 27
 trans 27
 optime 27
-India 27
 message 27
 aperir 27
 berillos 27
@@ -1355,6 +1355,7 @@ secreto 24
 coperi 24
 ruinas 24
 official 24
+urso 24
 medietate 24
 principio 24
 filios 24
@@ -1412,7 +1413,6 @@ fiction 23
 Italia 23
 Africa 23
 humanos 23
-urso 23
 Amor 23
 rosa 23
 fede 23
@@ -2400,6 +2400,7 @@ clarmente 12
 grave 12
 Grande 12
 peccato 12
+"Si 12
 cartas 12
 politico 12
 cordes 12
@@ -2580,7 +2581,6 @@ Cerca 11
 promenada 11
 experte 11
 invitation 11
-"Si 11
 Esseva 11
 ignorantia 11
 Sapeva 11
@@ -2636,6 +2636,7 @@ Francese 11
 inventate 11
 sclavos 11
 donava 11
+"Il 11
 Jove 11
 25 11
 computatores 11
@@ -2826,7 +2827,6 @@ veniente 10
 dirige 10
 molle 10
 climate 10
-"Il 10
 legal 10
 mundos 10
 scientias 10
@@ -2951,6 +2951,7 @@ guitarra 10
 accentuate 10
 nebula 10
 plateau 10
+futuer 10
 slitta 10
 caressava 10
 Ultra 10
@@ -3232,7 +3233,6 @@ verbos 9
 Aves 9
 commandar 9
 divertente 9
-futuer 9
 prohibe 9
 patrono 9
 signar 9
@@ -4620,6 +4620,7 @@ toalia 6
 Catalonia 6
 "No" 6
 messagero 6
+SUA 6
 estufato 6
 "Ha 6
 moschea 6
@@ -4680,6 +4681,7 @@ suggestion 5
 americano 5
 traduceva 5
 profito 5
+Washington 5
 characteristic 5
 Belle 5
 cognoscera 5
@@ -5363,7 +5365,6 @@ occurite 5
 complite 5
 guastava 5
 supervivente 5
-SUA 5
 heavy 5
 metal 5
 spaghetti 5
@@ -5424,6 +5425,7 @@ Musulmanes 5
 water 5
 closets 5
 cauchu 5
+patata 5
 haters 5
 feedback 5
 arrestara 5
@@ -5457,7 +5459,6 @@ videos 4
 Darwin 4
 sonor 4
 serrar 4
-Washington 4
 attaccava 4
 sweater 4
 separar 4
@@ -5613,6 +5614,7 @@ inversemente 4
 habituate 4
 controla 4
 sternutar 4
+nonne" 4
 Sovente 4
 removite 4
 viagiate 4
@@ -5949,6 +5951,7 @@ disgratia 4
 infortuna 4
 oblidara 4
 anciano 4
+cemeterio 4
 Blagovo 4
 stante 4
 sedente 4
@@ -6182,6 +6185,7 @@ angleses 4
 discordo 4
 vomitava 4
 labyrintho 4
+pilose 4
 Foras 4
 expulsate 4
 defia 4
@@ -6512,11 +6516,11 @@ Concentra 4
 Cognosceva 4
 abhorribile 4
 vuvuzela 4
-patata 4
 psychiatric 4
 alterate 4
 non-binari 4
 contusiones 4
+pissar 4
 Pascha 4
 Troppo 4
 cringe 4
@@ -6790,7 +6794,6 @@ satisfactori 3
 drappos 3
 plangeva 3
 attractiones 3
-nonne" 3
 cometa 3
 valises 3
 habente 3
@@ -7217,7 +7220,6 @@ capturate 3
 grandiose 3
 osava 3
 me; 3
-cemeterio 3
 clientela 3
 adde 3
 catena 3
@@ -7563,7 +7565,6 @@ Dansa 3
 vivemente 3
 Creta 3
 scandalo 3
-pilose 3
 exemplar 3
 convertite 3
 discipulos 3
@@ -7896,6 +7897,7 @@ Caliphato 3
 marin 3
 caliphas 3
 disputas 3
+turcos 3
 positiones 3
 conservative 3
 venetian 3
@@ -8196,7 +8198,6 @@ gin 3
 mammales 3
 tipo 3
 leaderes 3
-pissar 3
 tigrate 3
 bombos 3
 dogs 3
@@ -8230,6 +8231,7 @@ furchetta-coclear 3
 bottinas 3
 semana 3
 nimbo 3
+Istanbul 3
 Mamdani 3
 betulaceas 3
 rectification 3
@@ -9996,5 +9998,3 @@ parto 2
 ultimo 2
 ballerinas 2
 reager 2
-Pua 2
-proportiones 2

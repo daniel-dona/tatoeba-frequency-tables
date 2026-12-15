@@ -1,4 +1,4 @@
-on 29531
+on 29532
 ei 10823
 Tom 9934
 Hän 8501
@@ -9,7 +9,7 @@ ole 6380
 oli 5786
 En 4989
 Minä 4487
-Se 3821
+Se 3822
 hän 3614
 se 3435
 kuin 3387
@@ -90,7 +90,7 @@ Hänen 856
 Miten 855
 eivät 852
 Haluan 850
-Mikä 847
+Mikä 848
 enää 841
 tiedä 841
 tätä 831
@@ -245,9 +245,9 @@ Kukaan 348
 käyttää 348
 tykkää 348
 Milloin 347
+ajan 347
 yhtään 347
 tiennyt 347
-ajan 346
 mieltä 346
 Mistä 343
 mukaan 341
@@ -490,10 +490,10 @@ kuuluu 181
 Täällä 180
 paras 180
 lainkaan 180
+nimi 179
 etten 179
 Oletteko 179
 helppoa 178
-nimi 178
 unohda 178
 ette 178
 tavata 176
@@ -1166,6 +1166,7 @@ Joni 75
 iltapäivällä 74
 joi 74
 äitinsä 74
+vastasi 74
 Yritin 74
 pystyy 74
 opiskellut 74
@@ -1179,7 +1180,6 @@ Myös 74
 Tiesin 74
 leikkiä 74
 kuorossa 74
-vastasi 73
 meistä 73
 Löysin 73
 ongelmaa 73
@@ -2098,6 +2098,7 @@ oppinut 41
 lokakuuta 41
 Paljon 41
 Jää 41
+henkeä 41
 uuteen 41
 perhe 41
 Entä 41
@@ -2147,7 +2148,6 @@ kaunein 40
 välinen 40
 vasten 40
 ajattelen 40
-henkeä 40
 kirkossa 40
 lentokentälle 40
 ruoasta 40

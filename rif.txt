@@ -10,7 +10,7 @@ ar 156
 Mani 153
 war 128
 Necc 123
-Min 117
+Min 118
 Wer 117
 Qa 110
 zi 107
@@ -263,6 +263,7 @@ tunubil 9
 yedwel 9
 ataras 9
 Sakura 9
+teɛna 9
 zemmreɣ 9
 qqar 9
 inniɣ 9
@@ -304,7 +305,6 @@ ami 8
 aweddar 8
 Ijjen 8
 iḍlisen 8
-teɛna 8
 Iwdan 8
 macca 8
 Qa-t 8
@@ -5314,3 +5314,4 @@ tedja 1
 Tessiwer 1
 Tessiwel 1
 remdeɣ 1
+ariḥt-a 1

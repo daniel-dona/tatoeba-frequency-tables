@@ -1,16 +1,16 @@
-ang 35421
+ang 35422
 sa 28105
 ng 26606
 na 16914
 po 13881
-ko 12808
+ko 12809
 mga 12337
-Tom 9770
-si 9070
+Tom 9773
+si 9072
 ako 8471
 mo 6416
-ni 6366
-Hindi 6169
+ni 6367
+Hindi 6170
 at 5510
 ba 5394
 niya 4959
@@ -29,10 +29,10 @@ ninyo 2622
 kong 2579
 para 2505
 kung 2465
-Sa 2236
+Sa 2237
 iyon 2164
 iyan 2113
-pa 2010
+pa 2011
 lang 1801
 pong 1788
 kayo 1624
@@ -68,7 +68,7 @@ niyang 881
 dahil 857
 mula 853
 mas 830
-rin 809
+rin 810
 o 803
 Bakit 772
 pero 742
@@ -109,7 +109,7 @@ wala 519
 Kung 518
 Sino 516
 pumunta 514
-tingin 512
+tingin 513
 roon 503
 anak 497
 pera 496
@@ -347,7 +347,7 @@ galing 168
 mansanas 168
 ayaw 168
 kusina 168
-masaya 166
+masaya 167
 nangyari 165
 Esperanto 165
 niyan 165
@@ -816,6 +816,7 @@ trabahong 69
 agad 69
 ate 69
 daigdig 69
+pangit 69
 humingi 69
 Pinatay 69
 sugat 69
@@ -825,7 +826,6 @@ bakal 69
 iksamen 69
 katagal 68
 binabasa 68
-pangit 68
 Iniisip 68
 presyo 68
 piksiyon 68
@@ -1087,6 +1087,7 @@ magsasaka 52
 Kakain 52
 gaanong 52
 mantsa 52
+Hinalikan 52
 temperatura 52
 Hans 52
 guwapong 52
@@ -1106,7 +1107,6 @@ daga 51
 sulok 51
 estante 51
 Gagawin 51
-Hinalikan 51
 kawali 51
 tindero 51
 abilidad 51
@@ -1736,6 +1736,7 @@ lipunan 32
 Aalis 32
 Siyempre 32
 mangkok 32
+palaka 32
 sinehan 32
 obra 32
 dalaga 32
@@ -1779,7 +1780,6 @@ makilala 31
 "Anong 31
 nagustuhan 31
 parating 31
-palaka 31
 tirahan 31
 Latino 31
 binata 31

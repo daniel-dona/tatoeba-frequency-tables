@@ -1,10 +1,10 @@
-się 17522
+się 17523
 nie 14936
 jest 14605
 w 13170
 Tom 11520
 na 11041
-Nie 9677
+Nie 9679
 to 8992
 że 8381
 do 7956
@@ -14,12 +14,12 @@ To 4736
 Czy 4211
 mi 3853
 o 3655
-mnie 3648
+mnie 3649
 ma 3221
 co 3156
 On 3008
 za 2956
-jak 2855
+jak 2856
 tego 2666
 po 2592
 Mary 2470
@@ -41,7 +41,7 @@ dla 1518
 Toma 1441
 domu 1393
 Mam 1350
-tylko 1331
+tylko 1332
 być 1328
 Jak 1295
 Jest 1275
@@ -49,7 +49,7 @@ ten 1275
 jej 1255
 było 1244
 jego 1225
-mogę 1215
+mogę 1216
 zrobić 1201
 tu 1195
 będzie 1172
@@ -934,6 +934,7 @@ Mógłbyś 91
 sporo 90
 blisko 90
 Kot 90
+światło 90
 Nauczyciel 90
 deszczu 90
 pobliżu 90
@@ -944,7 +945,6 @@ pociągu 89
 kina 89
 Byłeś 89
 mówiąc 89
-światło 89
 siostry 89
 pamiętam 89
 Trudno 89
@@ -1942,6 +1942,7 @@ wy 43
 wyglądasz 43
 Myślałam 43
 klubu 42
+Aby 42
 Byli 42
 wzrostu 42
 musiała 42
@@ -1993,7 +1994,6 @@ biegać 41
 rachunek 41
 gazety 41
 równie 41
-Aby 41
 dobrej 41
 różnych 41
 jesz 41
@@ -2823,6 +2823,7 @@ Przyjdę 28
 przeczytałem 28
 założyć 28
 ognia 28
+dotykaj 28
 informacje 28
 trudu 28
 uczyłem 28
@@ -3036,7 +3037,6 @@ zawodu 26
 dala 26
 obcego 26
 przeczytał 26
-dotykaj 26
 roweru 26
 złamał 26
 znaczków 26
@@ -3701,6 +3701,7 @@ ilości 21
 wujka 21
 wymyślić 21
 interesująca 21
+prąd 21
 łatwy 21
 herbata 21
 konieczne 21
@@ -3871,7 +3872,6 @@ podobało 20
 ślubu 20
 formie 20
 jakiej 20
-prąd 20
 Miałeś 20
 wroga 20
 koszuli 20
@@ -8030,6 +8030,7 @@ leciała 9
 tłumaczem 9
 naturalnym 9
 Zajmij 9
+staram 9
 pierwszych 9
 autobusowego 9
 ważka 9
@@ -8891,7 +8892,6 @@ biegają 8
 Żyj 8
 grzech 8
 Oddychaj 8
-staram 8
 przygód 8
 łyżwach 8
 zakochani 8
@@ -9145,6 +9145,7 @@ wolałbym 7
 kłótni 7
 wrażenia 7
 wielce 7
+oszczędzać 7
 uważano 7
 porażką 7
 znali 7
@@ -9997,4 +9998,3 @@ Robiłam 7
 przetłumaczona 7
 szczurów 7
 akcentu 7
-obudziłam 7

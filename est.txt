@@ -1,10 +1,10 @@
-on 1686
+on 1687
 Ma 987
 ei 779
 Tom 650
 Kas 469
 sa 460
-Ta 379
+Ta 380
 et 357
 See 299
 ma 231
@@ -25,11 +25,11 @@ pole 130
 Me 130
 oled 107
 mulle 107
-selle 96
+selle 97
 Nad 95
+midagi 94
 mind 94
 mu 94
-midagi 93
 ära 89
 minu 88
 palju 84
@@ -41,12 +41,12 @@ Tomi 77
 meeldib 76
 tahan 75
 sulle 74
+Kus 73
 sind 72
-Kus 72
 kõik 71
+su 71
 nii 70
 siin 70
-su 70
 Mary 70
 mida 69
 Mis 68
@@ -150,11 +150,11 @@ ainult 26
 raamatut 26
 tead 26
 peale 26
+auto 26
 tahad 26
 juba 25
 süüa 25
 õpetaja 25
-auto 25
 siia 25
 Meil 25
 meeldi 25
@@ -642,6 +642,7 @@ vesi 6
 lähed 6
 ootas 6
 rääkis 6
+järgmine 6
 kuul 6
 väärt 6
 seitse 6
@@ -753,7 +754,6 @@ selga 5
 said 5
 ühtegi 5
 ellu 5
-järgmine 5
 Üks 5
 ostsid 5
 keelest 5
@@ -1335,6 +1335,7 @@ Hobune 3
 klaasi 3
 Saksamaale 3
 kaotada 3
+nädal 3
 märk 3
 nuttis 3
 Jack 3
@@ -1935,7 +1936,6 @@ särab 2
 nimekirjas 2
 teadsime 2
 armastus 2
-nädal 2
 suhkrut 2
 muudame 2
 sel 2
@@ -2358,6 +2358,7 @@ kuna 2
 jooksin 2
 jalamil 2
 tempel 2
+sõnaraamat 2
 burgerit 2
 Raamatukogu 2
 vasakule 2
@@ -2537,6 +2538,7 @@ pensionile 2
 Suvel 2
 kutsuti 2
 poisiga 2
+Ostsin 2
 Igaüks 2
 tulite 2
 aeglane 2
@@ -5116,7 +5118,6 @@ majast 1
 metroojaam 1
 lennujaama 1
 Kirjutuslaual 1
-sõnaraamat 1
 McDonaldsis 1
 Teekann 1
 korterit 1
@@ -6172,7 +6173,6 @@ aastast 1
 kulutasin 1
 kasse 1
 Söök 1
-Ostsin 1
 kohalikust 1
 Küla 1
 keskel 1
@@ -7061,3 +7061,6 @@ ohtlikum 1
 sitt 1
 tuleviku 1
 väetis 1
+korraldab 1
+peo 1
+Unustasid 1

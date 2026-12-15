@@ -1,12 +1,12 @@
-ir 4363
+ir 4366
 Es 3252
-Toms 1579
+Toms 1580
 ka 1358
 to 1352
-Vai 1267
+Vai 1269
 Man 1134
 es 974
-tu 960
+tu 962
 Viņš 918
 un 903
 par 819
@@ -18,8 +18,8 @@ Tas 733
 no 703
 tas 648
 ko 645
-kā 566
-uz 522
+kā 567
+uz 523
 ļoti 503
 esmu 482
 Tu 451
@@ -84,9 +84,9 @@ Viņam 148
 varētu 147
 vēl 147
 arī 145
+Šī 145
 Lūdzu 145
-Šī 144
-pie 144
+pie 145
 ja 142
 vajag 141
 būtu 139
@@ -138,9 +138,9 @@ tam 94
 viņiem 93
 šķiet 91
 Mans 88
+tad 88
 būs 87
 viņai 87
-tad 87
 Lai 86
 mazliet 85
 savas 84
@@ -154,7 +154,7 @@ kāds 81
 pat 81
 dzīvi 81
 laiku 81
-dienu 79
+dienu 80
 dzīvo 78
 līdz 78
 runāt 78
@@ -240,10 +240,10 @@ gribētu 49
 parasti 49
 Mērija 49
 Neviens 48
+manis 48
 ēst 48
 diena 47
 redzēt 47
-manis 47
 vaina 47
 dzīve 47
 Šodien 46
@@ -396,6 +396,7 @@ uzmanību 29
 dzīves 29
 gadu 28
 bijām 28
+dzimšanas 28
 acis 28
 izdevās 28
 ienīstu 28
@@ -414,7 +415,6 @@ suns 27
 māja 27
 lasīt 27
 strādāt 27
-dzimšanas 27
 grāmata 27
 ienīst 27
 nevajag 27
@@ -451,6 +451,7 @@ neviens 26
 Šīs 26
 divas 26
 zināju 26
+it 26
 cenšos 26
 kārtībā 26
 dzīvē 26
@@ -469,7 +470,6 @@ kamēr 25
 patiešām 25
 Viņas 25
 nedaudz 25
-it 25
 dodu 25
 pāri 25
 Sami 25
@@ -581,6 +581,7 @@ Zeme 20
 gaidīju 20
 redzu 20
 iespēja 20
+Šie 20
 vēlāk 20
 Tavs 20
 vietā 20
@@ -612,7 +613,6 @@ kaķis 19
 spēli 19
 prātā 19
 beidzot 19
-Šie 19
 darīšu 19
 izdarījis 19
 problēmas 19
@@ -652,6 +652,7 @@ Pat 18
 vieta 18
 koka 18
 nepatika 18
+izsalcis 18
 autobusu 18
 citi 18
 palīdzētu 18
@@ -683,7 +684,6 @@ Nekad 17
 pienu 17
 turpināja 17
 žēl 17
-izsalcis 17
 liels 17
 ēdienu 17
 maizi 17
@@ -794,6 +794,7 @@ rada 15
 smieklīgi 15
 vīlies 15
 paša 15
+patiesi 15
 vakarā 15
 citus 15
 skatās 15
@@ -842,6 +843,7 @@ plāns 14
 sākt 14
 dzeru 14
 mēģinu 14
+prot 14
 lielākā 14
 paskaidrot 14
 pagājušajā 14
@@ -852,7 +854,6 @@ dzīvs 14
 jūtu 14
 dzirdēju 14
 pasaules 14
-patiesi 14
 esot 14
 varēja 14
 Mērijai 14
@@ -910,7 +911,6 @@ Daži 13
 tomēr 13
 iepriekš 13
 skumji 13
-prot 13
 dažas 13
 jūties 13
 Vienkārši 13
@@ -1036,11 +1036,13 @@ mēģināju 12
 virsroku 12
 palīdzība 12
 spītīgs 12
+mašīna 11
 bīstami 11
 apsēdās 11
 iepazīties 11
 laimīgu 11
 atnāca 11
+peldēt 11
 parkā 11
 Dievs 11
 dažus 11
@@ -1133,7 +1135,6 @@ muguras 11
 piezvanīt 11
 Metjū 11
 Labrīt 10
-mašīna 10
 Cilvēks 10
 pieder 10
 vecumā 10
@@ -1262,7 +1263,6 @@ manām 9
 atrisināt 9
 skolotājs 9
 kalna 9
-peldēt 9
 Bērni 9
 apmierināts 9
 Nezinu 9
@@ -1404,6 +1404,7 @@ piedzimu 8
 atceros 8
 ceļos 8
 šos 8
+steidzies 8
 nepietiek 8
 nevarētu 8
 Daudz 8
@@ -1577,7 +1578,6 @@ sešos 7
 studentu 7
 klusi 7
 labas 7
-steidzies 7
 Ziemassvētkus 7
 dārgi 7
 zināms 7
@@ -1676,6 +1676,7 @@ mākslinieks 7
 Pastāsti 7
 cer 7
 sliktas 7
+drošības 7
 Alžīrijā 7
 īsts 7
 prātīgi 7
@@ -1916,7 +1917,6 @@ aizdomas 6
 "Tas 6
 būsim 6
 devies 6
-drošības 6
 dzīvību 6
 neēdu 6
 kuram 6
@@ -2734,6 +2734,7 @@ acīmredzami 4
 Priecājos 4
 Laimīgu 4
 pasakiet 4
+māk 4
 tikties 4
 cikos 4
 karu 4
@@ -3098,6 +3099,7 @@ apziņas 4
 tējai 4
 kafijai 4
 josta 4
+jostu 4
 Leons 4
 nesaku 4
 Drošība 4
@@ -3515,7 +3517,6 @@ Priecīgus 3
 Jauno 3
 dejot 3
 lēnāk 3
-māk 3
 Vienu 3
 Paklau 3
 nākamā 3
@@ -3779,6 +3780,7 @@ Jauns 3
 džentlmenis 3
 vēsturi 3
 samaksājis 3
+Noteikti 3
 salmu 3
 gulēšu 3
 sūdzējās 3
@@ -4103,7 +4105,7 @@ vielas 3
 vīrieti 3
 siera 3
 Uzvelc 3
-jostu 3
+melna 3
 ādas 3
 akcentu 3
 žogu 3
@@ -4625,6 +4627,7 @@ atvērtu 3
 skābekļa 3
 drūmi 3
 jāpasteidzas 3
+Emīlija 3
 stirnas 3
 komplimentu 3
 noslīku 3
@@ -4724,6 +4727,7 @@ viesmīlīgs 3
 saspieda 3
 vaboli 3
 joko 3
+dāvanas 3
 smiekliem 3
 izgāzos 3
 izgāzās 3
@@ -5277,6 +5281,7 @@ cilvēcei 2
 izlasījis 2
 lietains 2
 neiešu 2
+atnāksi 2
 Tēva 2
 vadītāju 2
 iekštelpās 2
@@ -5307,7 +5312,6 @@ pārdevu 2
 izstāstīšu 2
 Toms" 2
 bija" 2
-Noteikti 2
 Jēzus 2
 puiši 2
 gabalos 2
@@ -5837,7 +5841,6 @@ izņēma 2
 attīstās 2
 toksiskas 2
 zilu 2
-melna 2
 jālieto 2
 jostas 2
 jaunajiem 2
@@ -7299,7 +7302,6 @@ sūdzības 2
 necieš 2
 lakricu 2
 paradoksāli 2
-dāvanas 2
 nepaveicās 2
 varā 2
 dūšīgs 2
@@ -9015,7 +9017,6 @@ paredzējis 1
 lasījuši 1
 Lekcijas 1
 Vasarā 1
-atnāksi 1
 Tēvi 1
 Zirgs 1
 nams 1
@@ -9997,4 +9998,3 @@ sānceļos 1
 šaustīšana 1
 reāla 1
 iespaidā 1
-neveselīga 1

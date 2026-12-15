@@ -1,7 +1,7 @@
 tam 4556
 'e' 3593
 ghaH 2069
-'oH 1682
+'oH 1684
 Hol 1448
 je 1303
 Hoch 1189
@@ -51,7 +51,7 @@ Huch 321
 tlhoy 295
 jaj 294
 latlh 294
-chaq 292
+chaq 293
 bIQ 280
 vIghaj 277
 paq 277
@@ -435,6 +435,7 @@ ghajbogh 45
 qul 45
 QISten 45
 tlhIngan 44
+yap 44
 'el 44
 laD 44
 lut 44
@@ -445,7 +446,6 @@ luDab 44
 vItlhutlh 44
 Quj 44
 SIbI'Ha' 44
-yap 43
 Qob 43
 mu'tlhegh 43
 ba'taH 43
@@ -1275,6 +1275,7 @@ vIcheghDI' 15
 jIHDaq 15
 wamwI' 15
 vIqawbe' 15
+mungwIj'e' 15
 DapoQ 15
 vItuQ 15
 qechvam 15
@@ -1459,7 +1460,6 @@ qe'rot 13
 jIQal 13
 waqmeywIj 13
 may' 13
-mungwIj'e' 13
 chup 13
 lupong 13
 *Tom 13
@@ -1548,6 +1548,7 @@ Dochvetlh'e' 12
 juHlIjDaq 12
 yIchu'Ha' 12
 vIlIjpu' 12
+barat 12
 jISov 12
 Say'moHwI' 12
 wIlo' 12
@@ -1670,7 +1671,6 @@ puqloDlI' 11
 SoHvo' 11
 loj 11
 Quchlaw' 11
-barat 11
 lupwI'Daq 11
 QallaHbe' 11
 Qoylu'pu'DI' 11
@@ -3878,6 +3878,7 @@ qaqIHmo' 4
 bIghoSnIS 4
 lenglIj 4
 vI'uch 4
+bIyaj 4
 vengHomvam 4
 SIq 4
 veng'e' 4
@@ -4849,7 +4850,6 @@ nay'vam 3
 nabchaj 3
 vIlaDchu'ta' 3
 HaghmoH 3
-bIyaj 3
 yIlob 3
 Heghpu'mo' 3
 pIvqu' 3
@@ -6188,6 +6188,7 @@ vIlaDbe' 3
 ngeDqu'be' 3
 qenmeH 3
 letlh 3
+HIchop 3
 vIjal 3
 DaqrabDaq 3
 yItlheD 3
@@ -9997,4 +9998,3 @@ moDbe'chugh 2
 meqtej 2
 QISmaSmo' 2
 qaStaHvIQ 2
-lengtaH 2

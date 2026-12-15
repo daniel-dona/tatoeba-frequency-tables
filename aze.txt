@@ -1,6 +1,6 @@
 Tom 1029
-Mən 923
-O 751
+Mən 924
+O 753
 Bu 706
 bir 466
 var 450
@@ -20,8 +20,8 @@ ilə 182
 Sən 173
 daha 164
 Tomun 161
-bunu 150
-istəyirəm 149
+bunu 151
+istəyirəm 150
 yaxşı 145
 mənim 144
 edirəm 143
@@ -38,8 +38,8 @@ o 115
 Bir 114
 Azərbaycan 110
 yoxdur 107
+Mənə 107
 mən 106
-Mənə 106
 kimi 105
 etdi 104
 ən 103
@@ -52,7 +52,7 @@ qədər 94
 edir 92
 Meri 90
 Nə 89
-gəlir 85
+gəlir 87
 dəfə 85
 böyük 85
 danışmaq 84
@@ -71,10 +71,10 @@ olmasa 73
 sənin 71
 görə 71
 dedi 71
+onun 70
 niyə 70
 Niyə 70
 et 70
-onun 69
 istifadə 69
 hələ 67
 kömək 67
@@ -82,7 +82,7 @@ ona 66
 Heç 65
 Toma 65
 Hər 64
-Sənin 63
+Sənin 64
 məni 63
 ildə 63
 öz 62
@@ -127,10 +127,10 @@ indi 46
 idim 45
 haradadır 45
 İndi 45
+dilini 45
 yeni 45
 sizin 45
 kitab 44
-dilini 44
 burada 44
 istərdim 44
 bilir 44
@@ -163,13 +163,13 @@ dilində 38
 sizə 38
 Onların 38
 amma 38
-istəmirəm 37
+harada 37
 olmaq 37
 qəbul 37
 gecə 37
-harada 36
 gözəl 36
 məktəbə 36
+istəmirəm 36
 Əgər 36
 bizə 36
 Dünən 35
@@ -236,13 +236,13 @@ Gəl 28
 Yaponiyaya 28
 çoxlu 28
 Tomla 28
+cavab 27
 insan 27
 Yaxşı 27
 Burda 27
 qalib 27
 Birləşmiş 26
 Sadəcə 26
-cavab 26
 Yeni 26
 olar 26
 məndən 26
@@ -250,6 +250,7 @@ xoş 26
 həqiqətən 26
 Gələn 26
 Kim 26
+Burada 25
 geri 25
 Hansı 25
 danışır 25
@@ -259,7 +260,6 @@ danışmağa 25
 onlarla 25
 on 24
 iş 24
-Burada 24
 bilərsiniz 24
 maşın 24
 Bilirəm 24
@@ -348,6 +348,7 @@ Sİ 19
 bilərik 18
 tanış 18
 zəhmət 18
+verdim 18
 təşəkkür 18
 hava 18
 oğlu 18
@@ -373,7 +374,6 @@ asan 17
 beş 17
 Həyat 17
 dedim 17
-verdim 17
 pulu 17
 tez-tez 17
 beynəlxalq 17
@@ -445,6 +445,7 @@ Bunun 15
 istədi 15
 Get 15
 Allah 15
+Hamı 15
 işləyir 15
 etibar 15
 Buna 15
@@ -487,7 +488,6 @@ hamı 14
 yoxsa 14
 açıqdır 14
 Su 14
-Hamı 14
 Bizi 14
 keçən 14
 onların 14
@@ -538,6 +538,7 @@ qarşı 13
 Yaponiyada 13
 ancaq 13
 məcbur 13
+xoşuna 13
 çıxdı 13
 təqdim 13
 oxuyuram 13
@@ -593,7 +594,6 @@ məktəbdə 12
 vermə 12
 oxuya 12
 Onları 12
-xoşuna 12
 təxminən 12
 məsləhət 12
 şəhəridir 12
@@ -643,6 +643,7 @@ Həqiqətən 11
 taksi 11
 Qızlar 11
 sual 11
+xoşuma 11
 fransız 11
 getməyə 11
 başlayır 11
@@ -715,7 +716,6 @@ Yenidən 10
 kimdir 10
 yanında 10
 xahiş 10
-xoşuma 10
 idilər 10
 Bostona 10
 işləmir 10
@@ -910,6 +910,7 @@ yerləşən 8
 yağır 8
 Rusiya 8
 gülümsədi 8
+kağız 8
 qədim 8
 xoşlayır 8
 Bilmirəm 8
@@ -949,6 +950,7 @@ orta 8
 Özümü 8
 Hətta 8
 qəribə 8
+yatır 8
 həmin 8
 söhbət 8
 istədiyinizi 8
@@ -1068,7 +1070,6 @@ Atam 7
 balası 7
 oxudu 7
 kənd 7
-kağız 7
 dəqiq 7
 Problem 7
 əslində 7
@@ -1125,7 +1126,6 @@ dilinə 7
 alman 7
 həyatını 7
 ölkə 7
-yatır 7
 mənəm 7
 gözləri 7
 Otaq 7
@@ -1199,6 +1199,7 @@ müəllimidir 6
 Yer 6
 qoy 6
 min 6
+öyrənir 6
 vaxtım 6
 Macarıstanda 6
 yeddi 6
@@ -1460,7 +1461,6 @@ getmə 5
 doğulmuşam 5
 gözləyir 5
 Xoş 5
-öyrənir 5
 On 5
 qızdır 5
 Fransaya 5
@@ -1664,6 +1664,7 @@ qanayır 5
 götürdü 5
 Üzr 5
 Sizdən 5
+ayaqqabı 5
 təhlükəsiz 5
 Karl 5
 danışmayın 5
@@ -2001,6 +2002,7 @@ inana 4
 milyon 4
 yata 4
 problemini 4
+satılır 4
 bilən 4
 Misirdə 4
 pişiklər 4
@@ -2132,7 +2134,6 @@ inanıram 4
 İsanın 4
 İnsanların 4
 5 4
-ayaqqabı 4
 zarafatı 4
 yarpaq 4
 Bax 4
@@ -2686,7 +2687,6 @@ yadından 3
 şahmat 3
 oturun 3
 saatım 3
-satılır 3
 Ancaq 3
 yastıq 3
 pulun 3
@@ -4674,6 +4674,7 @@ xərclədilər 2
 itirdilər 2
 pulunu 2
 xərcləməməyə 2
+atasına 2
 Romanı 2
 eşq 2
 çıxarmaq 2
@@ -4688,6 +4689,7 @@ gətirib 2
 belini 2
 abunə 2
 oldunuz 2
+öyrədin 2
 abidənin 2
 onlayn 2
 Bankı 2
@@ -9966,7 +9968,6 @@ boşam 1
 xərcləyiblər 1
 xərclədin 1
 Atasına 1
-atasına 1
 Səfirliyə 1
 Uşağımı 1
 mümkündür 1
@@ -9997,4 +9998,3 @@ xəyallara 1
 inanmırsan 1
 edirdin 1
 şeytandır 1
-multivitamin 1

@@ -1,15 +1,15 @@
-de 4861
+de 4863
  3844
 pas 3354
-es 3137
-a 2898
+es 3138
+a 2899
 la 2840
-un 2287
+un 2290
 lo 2124
 que 1751
 Tom 1530
-Lo 1480
-Es 1436
+Lo 1481
+Es 1438
 una 1432
 La 1071
 e 968
@@ -71,7 +71,7 @@ veire 184
 Aquò 183
 sa 179
 cap 174
-bon 171
+bon 172
 qu'ei 170
 pòt 169
 Mon 169
@@ -100,7 +100,7 @@ d'un 136
 res 135
 veitura 135
 ieu 133
-pauc 130
+pauc 131
 vida 129
 Sabi 129
 dels 124
@@ -983,6 +983,7 @@ Au 16
 sud 16
 pensi 16
 pensa 16
+brave 16
 bonas 16
 degut 16
 vam 16
@@ -1043,7 +1044,6 @@ Dan 15
 vièlha 15
 l'èi 15
 error 15
-brave 15
 Veng 15
 programa 15
 visitar 15
@@ -1414,6 +1414,7 @@ fabrica 11
 cèrta 11
 M'as 11
 nud 11
+nafrat 11
 dents 11
 vegetarians 11
 semblava 11
@@ -1542,7 +1543,6 @@ compren 10
 Escoti 10
 compte 10
 bravament 10
-nafrat 10
 bòrd 10
 paquet 10
 utilizat 10
@@ -1582,6 +1582,7 @@ Tos 10
 Pèire 10
 aucèl 10
 endrech 10
+Mayas 10
 literatura 10
 mièg 10
 comprendre 10
@@ -1748,7 +1749,6 @@ pichons 9
 fada 9
 matinièr 9
 partiguèt 9
-Mayas 9
 arts 9
 nòva 9
 Poiriás 9
@@ -5690,6 +5690,7 @@ domestics 3
 decebuda 3
 gardava 3
 comissariat 3
+deputat 3
 escapar 2
 ruca 2
 quantas 2
@@ -7581,6 +7582,7 @@ desconcertantas 2
 desviat 2
 pletòra 2
 banquet 2
+chanças 2
 subreviu 2
 atirant 2
 quitava 2
@@ -9996,5 +9998,3 @@ perdón 1
 sanglòt 1
 creden 1
 Kiotò 1
-Ger 1
-trava 1

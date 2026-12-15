@@ -1,12 +1,12 @@
 yn 588
 i 362
-Mae 298
+Mae 300
 y 207
 Dw 198
 i'n 184
 Tom 171
 ddim 124
-o 118
+o 120
 ei 100
 ar 89
 hoffi 83
@@ -25,8 +25,8 @@ dy 57
 Wyt 57
 am 54
 Roedd 52
+ni 51
 mynd 50
-ni 49
 yw 48
 Mary 48
 i'r 47
@@ -38,9 +38,9 @@ byw 37
 â 37
 Ble 34
 newydd 34
+gyda 33
 hwn 32
 wyt 32
-gyda 32
 Beth 30
 nhw 30
 di 29
@@ -122,6 +122,7 @@ os 13
 prynu 13
 gwisgo 13
 yng 12
+arian 12
 amser 12
 Dydw 12
 oedd 12
@@ -150,7 +151,6 @@ Mennad 11
 dyn 10
 Pwy 10
 ydw 10
-arian 10
 iaith 10
 hapus 10
 Doedd 10
@@ -537,6 +537,7 @@ ohoni 3
 fo 3
 fam 3
 fuan 3
+gormod 3
 beidio 3
 gennym 3
 a’r 3
@@ -584,6 +585,7 @@ fyddwch 3
 Iawn 3
 chwilio 3
 ficrosgop 3
+ormod 3
 onid 3
 gwbl 3
 crys 3
@@ -785,7 +787,6 @@ ddianc 2
 llygod 2
 gerdded 2
 Allwch 2
-gormod 2
 Bwydodd 2
 Ydyn 2
 ddŵr 2
@@ -930,7 +931,6 @@ Collodd 2
 wrando 2
 imâm 2
 cysgu'n 2
-ormod 2
 baswn 2
 ddywedodd 2
 welodd 2
@@ -1004,6 +1004,7 @@ gadair 2
 fwyaf 2
 ysgrifennu'r 2
 Meddyg 2
+gynnon 2
 di'n 2
 cefnogi 2
 Abertawe 2
@@ -2553,7 +2554,6 @@ chath 1
 feddyg 1
 fyfyriwr 1
 saff 1
-gynnon 1
 Iseldireg 1
 moddion 1
 twpdra 1
